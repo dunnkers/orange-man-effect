@@ -14,11 +14,14 @@ dist/
 downloads/
 eggs/
 .eggs/
-lib/
-lib64/
+/lib/
+/lib64/
 parts/
 sdist/
 var/
+
+# Node (dashboard)
+node_modules/
 wheels/
 share/python-wheels/
 *.egg-info/

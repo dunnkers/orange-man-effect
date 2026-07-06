@@ -1,0 +1,936 @@
+[
+  {
+    "id": 49663056,
+    "datetime": "2026-01-02T10:34:21Z",
+    "headline": "President Trump In a Truth Social Post Earlier, Said If Iran Shots And Violently Kills Peaceful Protesters, Which Is Their Custom, The United States Of America Will Come To Their Rescue. We Are Locked And Loaded And Ready To Go",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49663056/president-trump-in-a-truth-social-post-earlier-said-if-iran-shots-and-violently-kills-peaceful-prote",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49679968,
+    "datetime": "2026-01-03T09:35:24Z",
+    "headline": "President Trump Posts On Truth Social 'The United States of America has successfully carried out a large scale strike against Venezuela and its leader, President Nicolas Maduro, who has been, along with his wife, captured and flown out of the Country. This operation was done in conjunction with U.S. Law Enforcement. Details to follow. There will be a News Conference today at 11 A.M., at Mar-a-Lago. ...'",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49679968/president-trump-posts-on-truth-social-the-united-states-of-america-has-successful",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49682961,
+    "datetime": "2026-01-05T01:40:03Z",
+    "headline": "What To Expect From S&P 500 And Nasdaq On Monday After Trump's Venezuela Strike?",
+    "summary": "U.S. stock futures are largely unchanged on Sunday evening, even as global markets react to American strikes on Venezuela, which ended in the capture of the nation&#39;s President Nicolás Maduro over the weekend. ",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/futures/26/01/49682961/what-to-expect-from-sp-500-and-nasdaq-on-monday-after-trumps-venezuela-strike",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 49683209,
+    "datetime": "2026-01-05T03:33:02Z",
+    "headline": "Trump's White House Will Likely Demand A Cut Of Venezuela's Oil Windfall, Says Former US Envoy",
+    "summary": "Former U.S envoy Richard Hass said that President Donald Trump&#39;s decision to depose Venezuelan leader Nicolás Maduro may be less about justice and more about securing access, and potentially profits from the Latin American nation&#39;s massive oil reserves.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/latin-america/26/01/49683209/trumps-white-house-will-likely-demand-a-cut-of-venezuelas-oil-windfall-says-former-us-envoy",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 49696833,
+    "datetime": "2026-01-05T15:50:58Z",
+    "headline": "Trump's Venezuela Shockwave Could Tip Oil Markets — Energy ETFs Are On Alert",
+    "summary": "Venezuela returning as a major oil producer could pressure long-term crude prices, raising new risks for energy ETFs.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/etfs/sector-etfs/26/01/49696833/venezuela-shockwave-could-tip-oil-markets-energy-etfs-are-on-alert",
+    "symbols": [
+      "BNO",
+      "USO",
+      "XLE"
+    ]
+  },
+  {
+    "id": 49700021,
+    "datetime": "2026-01-05T17:09:49Z",
+    "headline": "Trump Administration Has Held No Conversations With Exxon, Conoco, Or Chevron About Venezuela Before Or Since Maduro's Capture, According To Four Oil Industry Executives Familiar With The Matter",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49700021/trump-administration-has-held-no-conversations-with-exxon-conoco-or-chevron-about",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49707925,
+    "datetime": "2026-01-05T21:09:19Z",
+    "headline": "Venezuela Fallout Goes Global Under Trump's Revival Of Monroe Doctrine—But ETFs Refuse To Panic",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/etfs/emerging-market-etfs/26/01/49707925/venezuela-fallout-goes-global-under-trumps-revival-of-monroe-doctrine-but-etfs-refuse-to-panic",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49712160,
+    "datetime": "2026-01-05T23:25:13Z",
+    "headline": "'Trump Says The U.S. Is Not At War With Venezuela; Says U.S. May Subsidize An Effort By Oil Companies To Rebuild The Country's Energy Infrastructure; Says Project Could Take Less Than 18 Months'- NBC News",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49712160/trump-says-the-u-s-is-not-at-war-with-venezuela-says-u-s-may-subsidize-an-effort-by-oil-companies-to",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49713518,
+    "datetime": "2026-01-06T02:33:34Z",
+    "headline": "Stock Futures Flat After Dow Record; Trump Team Reportedly Set To Meet Oil Executives On Venezuela",
+    "summary": "U.S. stock futures are largely unchanged on Monday evening, after markets rallied during the regular session, in response to the raids against Venezuela over the weekend, which culminated in the capture of the country&#39;s President Nicolás Maduro.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/01/49713518/stock-futures-flat-after-dow-record-trump-team-reportedly-set-to-meet-oil-executives-on-venezuela",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49713794,
+    "datetime": "2026-01-06T04:22:16Z",
+    "headline": "Howard Lutnick Says Nicolás Maduro Didn't 'Unlock' Prosperity, Trump Will 'Fix' The Broken Venezuelan Economy And 'Rebuild' The Country",
+    "summary": "Commerce Secretary Howard Lutnick outlined a vision for Venezuela&#39;s recovery under President Donald Trump, saying that the nation&#39;s massive natural wealth was squandered under Nicolás Maduro, who was apprehended by American forces over the weekend.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/latin-america/26/01/49713794/howard-lutnick-says-nicolas-maduro-didnt-unlock-prosperity-trump-will-fix-the-broken-venezuelan-economy-and-rebuild-the-country",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49714954,
+    "datetime": "2026-01-06T08:01:38Z",
+    "headline": "'Major Oil Companies To Meet With Trump Administration On Venezuela, Sources Say' - CBS News",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49714954/major-oil-companies-to-meet-with-trump-administration-on-venezuela-sources-say-cbs-news",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49729478,
+    "datetime": "2026-01-06T16:29:52Z",
+    "headline": "President Trump Says Will Meet With 14 Insurance Companies In A Few Days; Also Meeting With Oil Companies",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49729478/president-trump-says-will-meet-with-14-insurance-companies-in-a-few-days-also-meeting-with-oil-compa",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49743428,
+    "datetime": "2026-01-07T00:04:16Z",
+    "headline": "President Trump Posts On Truth Social \"I am pleased to announce that the Interim Authorities in Venezuela will be turning over between 30 and 50 MILLION Barrels of High Quality, Sanctioned Oil, to the United States of America. This Oil will be sold at its Market Price, and that money will be controlled by me, as President of the United States of America, to ensure it is used to benefit the people of Venezuela and the United States! I have asked Energy Secretary Chris Wright to execute this plan...\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49743428/president-trump-posts-on-truth-social-i-am-pleased-to-announce-that-the-interim-a",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49744323,
+    "datetime": "2026-01-07T02:11:25Z",
+    "headline": "Trump Claims Venezuela Will Turn Over Up to 50 Million Barrels Of Oil To the US, With Proceeds 'Controlled by Me'",
+    "summary": " ",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49744323/trump-claims-venezuela-will-turn-over-up-to-50-million-barrels-of-oil-to-the-us-with-proceeds-controlled-by-me",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49752029,
+    "datetime": "2026-01-07T13:42:24Z",
+    "headline": "How Trump Is Turning Venezuelan Crude Into Geopolitical Weapon",
+    "summary": "Venezuelan oil is no longer free-flowing. Energy strategist Jeff Krimmel says U.S. policy will shape where barrels go — and when they impact prices.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49752029/venezuela-oil-political-weapon-trump-controls-crude-flows-krimmel-china-russia",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49756569,
+    "datetime": "2026-01-07T15:20:47Z",
+    "headline": "'Trump administration outlines demands Venezuela must meet to resume oil production '- CNN",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49756569/trump-administration-outlines-demands-venezuela-must-meet-to-resume-oil-production-cnn",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49771522,
+    "datetime": "2026-01-07T22:07:37Z",
+    "headline": "President Trump Posts On Truth Social \"I have just been informed that Venezuela is going to be purchasing ONLY American Made Products, with the money they receive from our new Oil Deal. These purchases will include, among other things, American Agricultural Products, and American Made Medicines, Medical Devices, and Equipment to improve Venezuela's Electric Grid and Energy Facilities...\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49771522/president-trump-posts-on-truth-social-i-have-just-been-informed-that-venezuela-is-going-to-be-purcha",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49773630,
+    "datetime": "2026-01-08T02:21:36Z",
+    "headline": "Elizabeth Warren Says Oil Executives Know More About Trump's 'Secret' Venezuela Plan Than The American People: 'Worse Than You Thought'",
+    "summary": "Sen. Elizabeth Warren (D-Mass.) claimed that leading oil company executives have more information on President Donald Trump&#39;s plans for Venezuela than the American public.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49773630/elizabeth-warren-says-oil-executives-know-more-about-trumps-secret-venezuela-plan-than-the-american-people-worse-than-you-thought",
+    "symbols": [
+      "CVX",
+      "USO"
+    ]
+  },
+  {
+    "id": 49774376,
+    "datetime": "2026-01-08T06:07:41Z",
+    "headline": "Trump's Venezuela Gamble Is Not A 'War For Oil,' Says Economist Paul Krugman: It Is A War For 'Oil Fantasies'",
+    "summary": "Economist Paul Krugman is casting doubts on the economic rationale behind President Donald Trump&#39;s recent actions in Venezuela, which led to the capture of the country&#39;s President Nicolás Maduro over the weekend. ",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49774376/trumps-venezuela-gamble-is-not-a-war-for-oil-says-economist-paul-krugman-it-is-a-war-for-oil-fantasies",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49775438,
+    "datetime": "2026-01-08T08:46:08Z",
+    "headline": "'Trump Says U.S. Oversight Of Venezuela Could Last For Years' - New York Times",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49775438/trump-says-u-s-oversight-of-venezuela-could-last-for-years-new-york-times",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49775526,
+    "datetime": "2026-01-08T08:56:57Z",
+    "headline": "'Trump Team Works Up Sweeping Plan To Control Venezuelan Oil For Years To Come' - WSJ",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49775526/trump-team-works-up-sweeping-plan-to-control-venezuelan-oil-for-years-to-come-wsj",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49781184,
+    "datetime": "2026-01-08T13:24:41Z",
+    "headline": "Trump Greenlights 500% Tariff Plan To Choke Off Russian Oil Bought By China, India And Brazil— Senate Vote Possible Next Week",
+    "summary": "Trump is said to have given the go-ahead for a bipartisan bill to pressure Russian oil buyers like China and India to cease their purchases.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49781184/trump-greenlights-500-tariff-plan-to-choke-off-russian-oil-bought-by-china-india-and-brazil-senate-vote-possible-next-week",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 49781334,
+    "datetime": "2026-01-08T13:30:16Z",
+    "headline": "US Oil Giants Seek 'Serious Guarantees' From Trump Before Investing In Venezuela: Report",
+    "summary": "U.S. oil companies are reportedly demanding &#34;serious guarantees&#34; from the administration before investing in Venezuela amid President Donald Trump&#39;s call for a reshaping of global energy markets. ",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49781334/us-oil-giants-seek-serious-guarantees-from-trump-before-investing-in-venezuela-report",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 49789489,
+    "datetime": "2026-01-08T16:21:20Z",
+    "headline": "Trump's 'Dream Military' Plan Whipsaws Defense Stocks; China Set to Approve H200, But Nvidia Seeks Cash Upfront",
+    "summary": "\n\n\n\nClassic Trump Whipsaw\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/49789489/trump-dream-military-plan-whipsaws-defense-stocks-china-set-to-approve-h200-but-nvidia-wants-cash-upfront",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49790348,
+    "datetime": "2026-01-08T16:41:32Z",
+    "headline": "Majority Of U.S. Senate Votes To Advance Resolution That Would Block Trump From Further Venezuela Military Action Without Congressional Authorization, Voting Continues",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49790348/majority-of-u-s-senate-votes-to-advance-resolution-that-would-block-trump-from-fu",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49793452,
+    "datetime": "2026-01-08T17:59:46Z",
+    "headline": "'The Senate Voted 52-47 To Block President Donald Trump From Further Military Action In Venezuela' - CNBC",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49793452/the-senate-voted-52-47-to-block-president-donald-trump-from-further-military-acti",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49806079,
+    "datetime": "2026-01-09T08:50:10Z",
+    "headline": "'Shale Chiefs Warn Trump That Venezuelan Oil Will Hobble US Drillers' - FT",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49806079/shale-chiefs-warn-trump-that-venezuelan-oil-will-hobble-us-drillers-ft",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49806451,
+    "datetime": "2026-01-09T09:42:15Z",
+    "headline": "President Trump Posts On Truth Social \"Venezuela is releasing large numbers of political prisoners as a sign of \"Seeking Peace.\" This is a very important and smart gesture. The U.S.A. and Venezuela are working well together, especially as it pertains to rebuilding, in a much bigger, better, and more modern form, their oil and gas infrastructure. Because of this cooperation, I have cancelled the previously expected second Wave of Attacks, which looks like it will not be needed...\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49806451/president-trump-posts-on-truth-social-venezuela-is-releasing-large-numbers-of-political-prisoners-as",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49810352,
+    "datetime": "2026-01-09T13:09:49Z",
+    "headline": "Scott Bessent Contradicts Trump, Says Oil Giants 'Not Interested' In Venezuela",
+    "summary": "Contrary to President Donald Trump&#39;s assurances, major oil companies are not keen on investing in Venezuela, according to  Treasury Secretary Scott Bessent.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49810352/scott-bessent-contradicts-trump-says-oil-giants-not-interested-in-venezuela",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 49816441,
+    "datetime": "2026-01-09T16:11:43Z",
+    "headline": "Mother of All Reports Undershoots; Meta's Nuclear Plan; Trump's $200B Mortgage Buy",
+    "summary": "\n\n\n\nFed Decision Harder\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/49816441/mother-of-all-reports-undershoots-metas-nuclear-plan-trumps-200b-mortgage-buy",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49821926,
+    "datetime": "2026-01-09T18:52:52Z",
+    "headline": "President Trump Says We Apologize To Oil Companies That We Cannot Take Today, But Secretary Of Energy, And Secretary Of Interior, Will See Them Over Next Week; Today's Meeting Will Almost Exclusively Be A Discussion On Venezuelan Oil, And Our Longterm Relationship With Venezuela; A Very Big Factor In This Involvement Will Be Reduction Of Oil Prices For American People",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/general/macro-notification/26/01/49821926/president-trump-says-we-apologize-to-oil-companies-that-we-cannot-take-today-but-secre",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49825114,
+    "datetime": "2026-01-09T20:47:39Z",
+    "headline": "'Trump Pressures Big Oil for $100 Billion Venezuela Spend' - Bloomberg",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49825114/trump-pressures-big-oil-for-100-billion-venezuela-spend-bloomberg",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49828812,
+    "datetime": "2026-01-10T06:39:50Z",
+    "headline": "Trump Presses US Oil Giants To Pour $100 Billion Into Venezuela As Greenland Ambitions Rise",
+    "summary": "President Donald Trump urged U.S. oil giants to invest $100 billion to revive Venezuela&#39;s oil industry after Maduro&#39;s removal, while also escalating rhetoric about taking action on Greenland to prevent China or Russia from gaining influence, even as energy executives voiced caution over political and legal risks.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49828812/trump-presses-us-oil-giants-to-pour-100-billion-into-venezuela-as-greenland-ambitions-rise",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49830606,
+    "datetime": "2026-01-10T19:11:46Z",
+    "headline": "Exxon Labels Venezuela 'Uninvestable' Without Major Reforms",
+    "summary": "President Trump has urged major US oil companies to invest at least $100 billion in Venezuela&#39;s oil sector, a proposition that has been met with skepticism by industry leaders.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/emerging-markets/26/01/49830606/exxon-labels-venezuela-uninvestable-without-major-reforms",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49833476,
+    "datetime": "2026-01-12T04:51:45Z",
+    "headline": "Trump Weighs Military Action In Iran: Crude Rallies As Geopolitical Risk Returns To World's Busiest Oil Route",
+    "summary": "As tensions continue to flare between the U.S. and Iran, global energy markets remain on edge, bringing the Middle East&#39;s famed Strait of Hormuz back in focus.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49833476/trump-weighs-military-action-in-iran-crude-rallies-as-geopolitical-risk-returns-to-worlds-busiest-oil-route",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49834151,
+    "datetime": "2026-01-12T07:18:53Z",
+    "headline": "Trump 'Inclined' To Keep Exxon Mobil Out Of Venezuela: 'Didn't Like Their Response'",
+    "summary": "Trump is contemplating excluding Exxon Mobil from his initiative to encourage U.S. companies to invest in Venezuela.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49834151/trump-inclined-to-keep-exxon-mobil-out-of-venezuela-didnt-like-their-response",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49844459,
+    "datetime": "2026-01-12T14:35:26Z",
+    "headline": "'Iran's foreign minister and Trump's envoy discussed protests, sources say'- Axios",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49844459/irans-foreign-minister-and-trumps-envoy-discussed-protests-sources-say-axios",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49856515,
+    "datetime": "2026-01-12T19:20:23Z",
+    "headline": "'White House Weighs Iran's Nuclear-Talks Offer as Trump Leans Toward Strikes'- WSJ",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49856515/white-house-weighs-irans-nuclear-talks-offer-as-trump-leans-toward-strikes-wsj",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49857002,
+    "datetime": "2026-01-12T19:40:33Z",
+    "headline": "'U.S. allows Mexico to provide oil to Cuba despite Trump's vow to cut off supply'- CBS News",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49857002/u-s-allows-mexico-to-provide-oil-to-cuba-despite-trumps-vow-to-cut-off-supply-cbs-news",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49861933,
+    "datetime": "2026-01-12T21:50:13Z",
+    "headline": "President Trump Posts On Truth Social \"Effective immediately, any Country doing business with the Islamic Republic of Iran will pay a Tariff of 25% on any and all business being done with the United States of America. This Order is final and conclusive. Thank you for your attention to this matter!\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/general/macro-notification/26/01/49861933/president-trump-posts-on-truth-social-effective-immediately-any-country-doing-business",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49864455,
+    "datetime": "2026-01-13T02:18:27Z",
+    "headline": "Trump's 'Drill Baby, Drill' Is Dead At Home And Abroad, Says Economist Paul Krugman: Oil Prices Are Not 'Sufficiently High'",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49864455/trumps-drill-baby-drill-is-dead-at-home-and-abroad-says-economist-paul-krugman-oil-prices-are-not-sufficiently-high",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49866041,
+    "datetime": "2026-01-13T07:41:44Z",
+    "headline": "China Opposes Illicit Unilateral Sanctions And Long-Arm Jurisdiction Following Trump Statement On 25% Tariff For Nations Doing Business With Iran",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49866041/china-opposes-illicit-unilateral-sanctions-and-long-arm-jurisdiction-following-trump-statement-on-25",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49866499,
+    "datetime": "2026-01-13T08:38:43Z",
+    "headline": "Exxon Moves Forward With Venezuela Oil Review After Trump Rebuke",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49866499/exxon-moves-forward-with-venezuela-oil-review-after-trump-rebuke",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49876124,
+    "datetime": "2026-01-13T14:48:16Z",
+    "headline": "President Trump Posts On Truth Social \"Iranian Patriots, KEEP PROTESTING - TAKE OVER YOUR INSTITUTIONS!!! Save the names of the killers and abusers. They will pay a big price. I have cancelled all meetings with Iranian Officials until the senseless killing of protesters STOPS. HELP IS ON ITS WAY. MIGA!!! PRESIDENT DONALD J. TRUMP\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/general/macro-notification/26/01/49876124/president-trump-posts-on-truth-social-iranian-patriots-keep-protesting-take-over-your-",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49885573,
+    "datetime": "2026-01-13T18:07:11Z",
+    "headline": "'Trump's envoy secretly met Iran's exiled crown prince'- Axios",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49885573/trumps-envoy-secretly-met-irans-exiled-crown-prince-axios",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49895863,
+    "datetime": "2026-01-14T02:18:29Z",
+    "headline": "Trump Says He's Going To Make Venezuela 'Strong' Again, Reveals Caracas Giving US 50 Million Barrels Of Oil Daily: 'Winning Is A Good Thing'",
+    "summary": "President Donald Trump said that the U.S. is receiving massive volumes of crude oil from Venezuela following the &#34;flawless&#34; military operation earlier this month, which led to the capture of the country&#39;s President, Nicolás Maduro.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49895863/trump-says-hes-going-to-make-venezuela-strong-again-reveals-caracas-giving-us-50-million-barrels-of-oil-daily-winning-is-a-good-thing",
+    "symbols": [
+      "XOM"
+    ]
+  },
+  {
+    "id": 49916560,
+    "datetime": "2026-01-14T18:25:15Z",
+    "headline": "Stocks Drop, Energy Sector Rises As Crude Eyes 6th Day Of Gains: What's Moving Markets Wednesday?",
+    "summary": "Wall Street retreated Wednesday as weakness in technology and financial stocks dragged major indexes lower, with investors remaining cautious ahead of a closely watched Supreme Court ruling on the legality of President Donald Trump&#39;s tariffs.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/01/49916560/stock-markets-today-trump-supreme-court-of-justice-tariffs-bank-stocks-earnings-wall-street-wednesday",
+    "symbols": [
+      "XLE"
+    ]
+  },
+  {
+    "id": 49919784,
+    "datetime": "2026-01-14T20:05:16Z",
+    "headline": "President Trump Says Have Been Told Killing In Iran Is Stopping, No Plan For Executions",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49919784/president-trump-says-have-been-told-killing-in-iran-is-stopping-no-plan-for-execu",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49923969,
+    "datetime": "2026-01-14T22:30:18Z",
+    "headline": "President Trump Posts On Truth Social \"This morning I had a very good call with the Interim President of Venezuela, Delcy Rodríguez. We are making tremendous progress, as we help Venezuela stabilize and recover. Many topics were discussed, including Oil, Minerals, Trade and, of course, National Security. This partnership between the United States of America and Venezuela will be a spectacular one FOR ALL..\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/general/macro-notification/26/01/49923969/president-trump-posts-on-truth-social-this-morning-i-had-a-very-good-call-with-the-int",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49925764,
+    "datetime": "2026-01-15T04:19:53Z",
+    "headline": "Iran Reopens Airspace Following Five-Hour Closure Amid Brewing Tensions With Trump",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/travel/26/01/49925764/iran-reopens-airspace-following-five-hour-closure-amid-brewing-tensions-with-trump",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49926941,
+    "datetime": "2026-01-15T07:46:14Z",
+    "headline": "'Trump Questions Reza Pahlavi's Ability To Garner Support In Iran' - Reuters Exclusive",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49926941/trump-questions-reza-pahlavis-ability-to-garner-support-in-iran-reuters-exclusive",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49931433,
+    "datetime": "2026-01-15T12:57:21Z",
+    "headline": "Trump's Move On Venezuela Starves China Of A Top Construction Resource",
+    "summary": "Trump&#39;s intervention in Venezuela aims to control its valuable heavy oil reserves, which are crucial for China&#39;s infrastructure needs.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/49931433/trumps-move-on-venezuela-starves-china-of-a-top-construction-resource",
+    "symbols": [
+      "BNO",
+      "USO"
+    ]
+  },
+  {
+    "id": 49932444,
+    "datetime": "2026-01-15T13:28:18Z",
+    "headline": "U.S. Seized Venezuela-linked Tanker Ahead Of Machado-Trump Meeting - Reuters",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49932444/u-s-seized-venezuela-linked-tanker-ahead-of-machado-trump-meeting-reuters",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49939402,
+    "datetime": "2026-01-15T15:40:00Z",
+    "headline": "Treasury Secretary Bessent Posts On X \"The United States stands firmly behind the Iranian people in their call for freedom and justice. At the direction of President Trump, the Treasury Department is sanctioning key Iranian leaders involved in the brutal crackdown against the Iranian people. Treasury will use every tool to target those behind the regime's tyrannical oppression of human rights.\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49939402/treasury-secretary-bessent-posts-on-x-the-united-states-stands-firmly-behind-the-iranian-people-in-t",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49947526,
+    "datetime": "2026-01-15T18:47:04Z",
+    "headline": "White House Leavitt Says Trump Closely Monitoring Situation On Ground In Iran; Trump Keeping All Options On Table",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/49947526/white-house-leavitt-says-trump-closely-monitoring-situation-on-ground-in-iran-trump-keeping-all-opti",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49970700,
+    "datetime": "2026-01-16T16:47:47Z",
+    "headline": "Trump's Power Move; Smart money Not Buying Semi Stocks At ATH",
+    "summary": "\n\n\n\nNew High For Semiconductors\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/49970700/trump-power-move-smart-money-not-buying-semi-stocks-at-ath",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49972784,
+    "datetime": "2026-01-16T17:42:40Z",
+    "headline": "President Trump Posts On Truth Social \"I greatly respect the fact that all scheduled hangings, which were to take place yesterday (Over 800 of them), have been cancelled by the leadership of Iran. Thank you!\"",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49972784/president-trump-posts-on-truth-social-i-greatly-respect-the-fact-that-all-schedul",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49976099,
+    "datetime": "2026-01-16T19:24:32Z",
+    "headline": "U.S. Energy Department Says The Trump Administration Is Not Currently Considering Using Venezuelan Oil To Fill The Strategic Petroleum Reserve",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49976099/u-s-energy-department-says-the-trump-administration-is-not-currently-considering-",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 49984094,
+    "datetime": "2026-01-17T16:46:18Z",
+    "headline": "Iran's Streets Quiet as Top Cleric Threatens 'Revenge' Against Trump",
+    "summary": "Iran&#39;s streets appear calm after a deadly crackdown as a hard-line cleric urges executions, threatens Trump, and tensions keep markets on edge.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49984094/irans-streets-quiet-as-top-cleric-threatens-revenge-against-trump",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49987740,
+    "datetime": "2026-01-19T08:49:42Z",
+    "headline": "Trump Slams NYSE's Texas Expansion As 'Unbelievably Bad' For New York—Calls Out New Mayor Zohran Mamdani",
+    "summary": "President Donald Trump has voiced strong opposition to the expansion of the New York Stock Exchange (NYSE) into Texas, branding it as &#34;unbelievably&#34; detrimental to New York.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/49987740/trump-slams-nyses-texas-expansion-as-unbelievably-bad-for-new-york-calls-out-new-mayor-zohran-mamdani",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 49994681,
+    "datetime": "2026-01-20T07:43:35Z",
+    "headline": "Exclusive: Trump Wants Exxon In Venezuela, But This Oil Vet Says Only 'Tokenization' Of Barrels Will Make It Safe",
+    "summary": "Exclusive: Ex-Petronas trader Baron Lamarre tells Benzinga why &#39;tokenized&#39; oil is the only way to secure Trump&#39;s push for Exxon in Venezuela.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/49994681/exclusive-trump-wants-exxon-in-venezuela-but-this-oil-vet-says-only-tokenization-of-barrels-will-make-it-safe",
+    "symbols": [
+      "XOM"
+    ]
+  },
+  {
+    "id": 50012542,
+    "datetime": "2026-01-20T17:04:02Z",
+    "headline": "Takaichi/Trump Ambition Trigger Stock Market Sell Off",
+    "summary": "\n\n\n\nCrosscurrents\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/50012542/takaichi-trump-ambition-trigger-stock-market-sell-off",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50016760,
+    "datetime": "2026-01-20T18:59:06Z",
+    "headline": "President Trump Says Maybe We Can Have Maria Machado Involved In 'Some Way' In Venezuela",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/50016760/president-trump-says-maybe-we-can-have-maria-machado-involved-in-some-way-in-venezuela",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50019601,
+    "datetime": "2026-01-20T20:25:12Z",
+    "headline": "President Trump Says We've Taken 50 Million Barrels Of Oil Out Of Venezuela",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50019601/president-trump-says-weve-taken-50-million-barrels-of-oil-out-of-venezuela",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50040542,
+    "datetime": "2026-01-21T15:47:09Z",
+    "headline": "Trump Doubles Down On Greenland At Davos: 'We Want A Piece Of Ice'",
+    "summary": "Trump doubled down at Davos on acquiring Greenland, calling it a core U.S. security interest as markets rebounded and energy stocks led gains.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/50040542/donald-trump-davos-speech-greenland-acquisition",
+    "symbols": [
+      "XLE"
+    ]
+  },
+  {
+    "id": 50042739,
+    "datetime": "2026-01-21T16:25:27Z",
+    "headline": "Saudi Arabia, Turkey, Egypt, Jordan, Indonesia, Pakistan, Qatar Accept Invitation To Join Trump's Board Of Peace; Each Country Will Sign Accession Documents According To Its Legal Procedures",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50042739/saudi-arabia-turkey-egypt-jordan-indonesia-pakistan-qatar-accept-invitation-to-jo",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50043611,
+    "datetime": "2026-01-21T16:47:20Z",
+    "headline": "Gold Overbought In Short-Term, Vulnerable To Pullback",
+    "summary": "\n\n\n\nTrump Front And Center\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/50043611/gold-overbought-in-short-term-vulnerable-to-pullback",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50046478,
+    "datetime": "2026-01-21T17:48:45Z",
+    "headline": "Trump Calls Market Dip 'Peanuts', Forecasts Historic Rally",
+    "summary": "Trump predicts Dow Jones Industrial Average will reach 50,000 and double in short time. Markets rebound following Tuesday losses.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/01/50046478/trump-calls-market-dip-peanuts-forecasts-historic-rally",
+    "symbols": [
+      "XLE"
+    ]
+  },
+  {
+    "id": 50049022,
+    "datetime": "2026-01-21T18:57:14Z",
+    "headline": "Stocks Rebound On Trump's Remarks, Natural Gas Rockets: What's Moving Markets Wednesday?",
+    "summary": "After Tuesday&#39;s sharp sell-off, triggered by renewed fears of potential U.S. tariffs on Europe tied to President Donald Trump&#39;s stance on Greenland, Wall Street attempted a cautious rebound in Wednesday&#39;s session.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/equities/26/01/50049022/stock-market-news-wednesday-trump-davos-speech-greenland-security-natural-gas-weather-cold",
+    "symbols": [
+      "XLE"
+    ]
+  },
+  {
+    "id": 50052084,
+    "datetime": "2026-01-21T20:20:50Z",
+    "headline": "Live On CNBC, President Trump Says Hopes There Will Not Be Further Action On Iran; Just Ordered 25 Additional B2 Bombers",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50052084/live-on-cnbc-president-trump-says-hopes-there-will-not-be-further-action-on-iran-",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50054742,
+    "datetime": "2026-01-21T21:24:15Z",
+    "headline": "Trump's Davos Energy Pitch Fuels Traditional Energy, Nuclear, Pressures Clean Energy ETFs",
+    "summary": "Trump&#39;s Davos remarks on nuclear and fossil fuels spark a shift in energy ETFs, as investors reassess clean, nuclear and traditional energy exposure.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/etfs/sector-etfs/26/01/50054742/trumps-davos-energy-pitch-fuels-traditional-energy-nuclear-pressures-clean-energy-etfs",
+    "symbols": [
+      "XLE"
+    ]
+  },
+  {
+    "id": 50107444,
+    "datetime": "2026-01-23T18:41:16Z",
+    "headline": "Trump Promised To Cut Your Energy Bill In Half — Why Are Costs Still Surging?",
+    "summary": "Americans were promised cheaper energy. Instead, heating costs are projected to rise 9.2% this season, the NEADA projects.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/politics/26/01/50107444/trump-promised-cheaper-power-why-energy-bill-higher",
+    "symbols": [
+      "CVX",
+      "XLE",
+      "XOM"
+    ]
+  },
+  {
+    "id": 50163912,
+    "datetime": "2026-01-27T16:37:40Z",
+    "headline": "Trump Threatens South Korea But KOSPI Hits New High; India-EU Sign Mother of All Deals; The Silver Gamma Squeeze",
+    "summary": "\n\n\n\nSilver Gamma Squeeze\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/50163912/trump-threatens-south-korea-but-kospi-hits-new-high-india-eu-sign-mother-of-all-deals",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50177558,
+    "datetime": "2026-01-27T22:54:57Z",
+    "headline": "President Trump Says Working For A Deal On E15; I Would Sign A Bill On It Without Delay",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/50177558/president-trump-says-working-for-a-deal-on-e15-i-would-sign-a-bill-on-it-without-delay",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50187440,
+    "datetime": "2026-01-28T13:41:59Z",
+    "headline": "Trump's Iran Threat Reignites Oil Rally — These Energy Stocks Are Surging",
+    "summary": "Oil prices jumped Wednesday as Trump&#39;s Iran rhetoric reignited geopolitical risk premiums, pushing WTI above $63, Brent to $68 and lifting U.S. energy stocks.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/50187440/oil-wti-rallies-after-trump-tweet-on-iran-massive-armada-energy-stocks-moving-this-month",
+    "symbols": [
+      "CVX",
+      "XLE",
+      "XOM"
+    ]
+  },
+  {
+    "id": 50198020,
+    "datetime": "2026-01-28T16:53:03Z",
+    "headline": "Trump's Comments Weaken Dollar; Micron Appears Overbought",
+    "summary": "\n\n\n\nMemory Supercycle\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/50198020/trump-comments-weaken-dollar-micron-appears-overbought",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50217223,
+    "datetime": "2026-01-29T08:28:16Z",
+    "headline": "Exxon Mobil Q4 Preview: Refining Resilience Expected To Soften Blow From Lower Oil Prices As CEO Open To Venezuela Re-Entry Under Trump",
+    "summary": "ExxonMobil Q4 Preview: Refining resilience vs. lower oil prices. Experts debate XOM&#39;s Venezuela potential under Trump, 2026 growth outlook.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/earnings/26/01/50217223/exxon-mobil-q4-preview-refining-resilience-expected-to-soften-blow-from-lower-oil-prices-as-ceo-open-to-venezuela-re-entry-under-trump",
+    "symbols": [
+      "XOM"
+    ]
+  },
+  {
+    "id": 50239773,
+    "datetime": "2026-01-29T17:15:11Z",
+    "headline": "President Trump On Middle East, Says Hamas Was A Big Factor In Getting The Hostages Back; Trump Envoy Witkoff On Gaza, Says In Second Phase Now; Looks Like Hamas Is Going To Disarm",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50239773/president-trump-on-middle-east-says-hamas-was-a-big-factor-in-getting-the-hostage",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50251125,
+    "datetime": "2026-01-29T21:36:06Z",
+    "headline": "Chevron Q4 Preview: Why Warren Buffett, Donald Trump May Both Be Listening To This Earnings Report",
+    "summary": "Chevron is among the oil stocks that could benefit from the recent military actions taken by the U.S. in Venezuela.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/previews/26/01/50251125/chevron-q4-preview-why-warren-buffett-donald-trump-may-both-be-listening-to-this-earnings-report",
+    "symbols": [
+      "CVX"
+    ]
+  },
+  {
+    "id": 50253671,
+    "datetime": "2026-01-29T23:21:09Z",
+    "headline": "White House Announces President Trump Signed An Executive Order Declaring A National Emergency And Establishing A Process To Impose Tariffs On Goods From Countries That Sell Or Otherwise Provide Oil To Cuba",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/news/26/01/50253671/white-house-announces-president-trump-signed-an-executive-order-declaring-a-national-emergency-and-e",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50261986,
+    "datetime": "2026-01-30T12:50:36Z",
+    "headline": "Chevron To Maintain Cap On Venezuela Spending Despite Trump's Investment Push: Report",
+    "summary": "Despite President Donald Trump&#39;s call for increased investment in Venezuela, Chevron Corporation (NYSE: CVX) has decided to maintain its current level of capital spending in the country.",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/markets/commodities/26/01/50261986/chevron-to-maintain-cap-on-venezuela-spending-despite-trumps-investment-push-report",
+    "symbols": [
+      "CVX",
+      "XOM"
+    ]
+  },
+  {
+    "id": 50271045,
+    "datetime": "2026-01-30T16:10:03Z",
+    "headline": "Trump Picking Warsh Is Brilliant",
+    "summary": "\n\n\n\nFed Chair\n\n\n",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/Opinion/26/01/50271045/trump-picking-warsh-is-brilliant",
+    "symbols": [
+      "USO"
+    ]
+  },
+  {
+    "id": 50274040,
+    "datetime": "2026-01-30T17:19:58Z",
+    "headline": "President Trump Says Large Armada Heading Toward Iran, Even Larger Than Venezuela; Iran Does Want To Make A Deal",
+    "summary": "",
+    "source": "benzinga",
+    "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50274040/president-trump-says-large-armada-heading-toward-iran-even-larger-than-venezuela-",
+    "symbols": [
+      "USO"
+    ]
+  }
+]

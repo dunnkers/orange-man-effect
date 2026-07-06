@@ -1,0 +1,1530 @@
+[
+  {
+    "id": "2025-01-20-drill-baby-drill",
+    "date": "2025-01-20",
+    "title": "Inauguration: 'drill, baby, drill' era begins",
+    "summary": "Trump takes office, declares a national energy emergency and signs a wave of executive orders to expand fossil-fuel production and reverse offshore drilling bans. Oil slips on the supply-expansion outlook.",
+    "category": "domestic-energy",
+    "significance": 4,
+    "direction": "down",
+    "moves": {},
+    "articles": [
+      {
+        "headline": "Trump Day 1, Executive Order Tsunami Incoming: Energy, Inflation, Immigration In Focus But What About Tariffs?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/regulations/25/01/43084601/trump-day-1-executive-order-tsunami-incoming-heres-what-hes-signing-first",
+        "datetime": "2025-01-20T16:17:40Z"
+      },
+      {
+        "headline": "Trump's 'Drill, Baby, Drill' Era Begins: Oil Prices Tumble, US Energy Stocks Edge Up",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/regulations/25/01/43097430/trumps-drill-baby-drill-era-begins-oil-prices-tumble-us-energy-stocks-edge-up",
+        "datetime": "2025-01-21T14:06:20Z"
+      },
+      {
+        "headline": "Benzinga Market Summary: S&P Rises Following Trump Inauguration, EV Stocks Fall After Trump Revokes Mandate, Oil Drops On Supply Concerns After Trump Declares National Energy Emergency",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/01/43101977/benzinga-market-summary-s-p-rises-following-trump-inauguration-ev-stocks-fall-aft",
+        "datetime": "2025-01-21T15:35:09Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-01-23-opec-davos",
+    "date": "2025-01-23",
+    "title": "Trump asks Saudi Arabia and OPEC to lower oil prices",
+    "summary": "Speaking to Davos, Trump says he will ask Saudi Arabia and OPEC to 'bring down the cost of oil'. Crude falls on the jawboning.",
+    "category": "opec",
+    "significance": 3,
+    "direction": "down",
+    "moves": {
+      "USO": -1.52,
+      "BNO": -1.22,
+      "XLE": 0.46,
+      "XOM": 0.57,
+      "CVX": -0.26,
+      "OXY": 0.28
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says Will Be Asking Saudi Arabia And OPEC To Bring Down Cost Of Oil",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/01/43166512/president-trump-says-will-be-asking-saudi-arabia-and-opec-to-bring-down-cost-of-o",
+        "datetime": "2025-01-23T16:14:55Z"
+      },
+      {
+        "headline": "Benzinga Market Summary: S&P Rises, Oil Falls After Trump Indicates He Will Ask OPEC To Bring Costs Down, Chip Stocks On Watch Following Cautious Demand Outlook From SK Hynix",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/01/43171137/benzinga-market-summary-s-p-rises-oil-falls-after-trump-indicates-he-will-ask-ope",
+        "datetime": "2025-01-23T18:22:15Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-01-31-canada-mexico-tariffs",
+    "date": "2025-01-31",
+    "title": "25% tariffs on Canada and Mexico; oil and gas tariffs threatened",
+    "summary": "Trump confirms 25% tariffs on Canada and Mexico from Feb 1 and floats tariffs on oil and gas imports by Feb 18, rattling energy markets that depend on Canadian crude.",
+    "category": "tariffs",
+    "significance": 3,
+    "direction": "mixed",
+    "moves": {
+      "USO": 0.35,
+      "BNO": 0.32,
+      "XLE": -2.8,
+      "XOM": -2.5,
+      "CVX": -4.56,
+      "OXY": -4.64
+    },
+    "articles": [
+      {
+        "headline": "Trump's Tariffs Could Force US To Buy Venezuelan Oil: 'There's No Other Option On The Table,' Says Canada's Foreign Minister Melanie Joly",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/25/01/43377455/trumps-tariffs-could-force-us-to-buy-venezuelan-oil-theres-no-other-option-on-the-table-says-canadas-foreign-minister",
+        "datetime": "2025-01-31T07:45:42Z"
+      },
+      {
+        "headline": "White House Says Reuters Report On Tariffs Are False; Feb. 1 Deadline Still Holds; Trump Will Implement 25% Tariffs On Mexico, Canada And 10% On China; No Update On Exemptions; Tariffs Will Be Up For Public Consumption On Saturday",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/01/43400822/white-house-says-reuters-report-on-tariffs-are-false-feb-1-deadline-still-holds-t",
+        "datetime": "2025-01-31T18:21:08Z"
+      },
+      {
+        "headline": "Wall Street Sinks On Trump's Tariff Announcement, Bitcoin Drops 3%, Dollar Soars (CORRECTED)",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/regulations/25/01/43403052/wall-street-sinks-on-trumps-tariff-announcement-bitcoin-drops-3-dollar-soars",
+        "datetime": "2025-01-31T20:45:02Z"
+      },
+      {
+        "headline": "Trump Says We Will Put Tariffs On Chips And Oil And Gas, Says Oil And Gas Tariffs By Feb 18",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/01/43403797/trump-says-we-will-put-tariffs-on-chips-and-oil-and-gas-says-oil-and-gas-tariffs-",
+        "datetime": "2025-01-31T20:56:00Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-02-04-iran-max-pressure",
+    "date": "2025-02-04",
+    "title": "'Maximum pressure' memorandum on Iran",
+    "summary": "Trump signs a memorandum restoring the maximum-pressure campaign against Iran, aiming to drive its oil exports to zero. WTI jumps above $73 and energy stocks rally.",
+    "category": "sanctions",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": -0.4,
+      "BNO": 0.23,
+      "XLE": 2.09,
+      "XOM": 2.68,
+      "CVX": 2.6,
+      "OXY": 2.63
+    },
+    "articles": [
+      {
+        "headline": "Trump Prepares Maximum Pressure On Iran: Oil Jumps Above $73, Energy Stocks Rally",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/02/43469234/trump-prepares-maximum-pressure-on-iran-oil-jumps-above-73-energy-stocks-rally",
+        "datetime": "2025-02-04T16:21:14Z"
+      },
+      {
+        "headline": "Trump Signs Memorandum On Iran, Says Iran Cannot Have A Nuclear Weapon, Says He Would Hold Talks With His Iranian Counterpart; Says We Have The Right To Block The Sale Of Iranian Oil To Other Nations",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/02/43476174/trump-signs-memorandum-on-iran-says-iran-cannot-have-a-nuclear-weapon-says-he-wou",
+        "datetime": "2025-02-04T20:00:32Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-02-12-putin-call",
+    "date": "2025-02-12",
+    "title": "'Highly productive' Trump–Putin call starts Ukraine peace push",
+    "summary": "A long Trump–Putin phone call kicks off Ukraine peace negotiations. Traders price in the eventual return of Russian barrels and oil sells off.",
+    "category": "geopolitics",
+    "significance": 3,
+    "direction": "down",
+    "moves": {
+      "USO": -2.49,
+      "BNO": -2.47,
+      "XLE": -2.41,
+      "XOM": -3.87,
+      "CVX": -1.61,
+      "OXY": -1.6
+    },
+    "articles": [
+      {
+        "headline": "Trump-Putin 'Highly Productive' Call Sparks Oil Sell-Off As Investors Eye Geopolitical De-Escalation",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/02/43674775/trump-putin-highly-productive-call-sparks-oil-sell-off-as-investors-eye-geopolitical-de-escalation",
+        "datetime": "2025-02-12T21:06:43Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-02-27-chevron-venezuela-revoked",
+    "date": "2025-02-27",
+    "title": "Chevron's Venezuela oil license revoked",
+    "summary": "Trump reverses Chevron's license to operate in Venezuela, tightening pressure on the Maduro regime and removing supply from the market. Crude rises.",
+    "category": "sanctions",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 1.94,
+      "BNO": 1.58,
+      "XLE": 0.54,
+      "XOM": 0.63,
+      "CVX": 0.99,
+      "OXY": 0.21
+    },
+    "articles": [
+      {
+        "headline": "Trump Shuts Down Chevron's Venezuela Oil Permit, Tightening Pressure On Maduro Regime: Crude Oil Prices Rise On Supply Concerns",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/25/02/44000386/trump-shuts-down-chevrons-venezuela-oil-permit-tightening-pressure-on-maduro-regime-crude-oil-prices-rise-on-supply-concerns",
+        "datetime": "2025-02-27T10:16:25Z"
+      },
+      {
+        "headline": "Asia Market Mixed, Europe Slides On Tariff Plans; Crude Oil Climbs As Trump Reverses Chevron's Venezuela License - Global Markets Today While US Slept",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/25/02/44001562/asia-market-mixed-europe-slides-on-tariff-plans-crude-oil-climbs-as-trump-reverses-chevrons-venezuela-license-global-markets-today-while-us-slept",
+        "datetime": "2025-02-27T11:26:42Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-03-24-venezuela-secondary-tariffs",
+    "date": "2025-03-24",
+    "title": "25% 'secondary tariff' on buyers of Venezuelan oil",
+    "summary": "Trump says any country buying Venezuelan oil or gas will pay a 25% tariff on all trade with the US — a novel sanctions-by-tariff tool. Oil rallies and Exxon hits 16-week highs.",
+    "category": "tariffs",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 1.48,
+      "BNO": 1.34,
+      "XLE": 0.37,
+      "XOM": 0.26,
+      "CVX": 0.16,
+      "OXY": -0.04
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says Will Put Secondary Tariff On Venezuela; Says Any Country That Buys Oil, Gas From Venezuela Will Pay 25 PCT Tariff To US; Tariff To Take Effect April 2,",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/03/44459614/president-trump-says-will-put-secondary-tariff-on-venezuela-says-any-country-that",
+        "datetime": "2025-03-24T14:40:33Z"
+      },
+      {
+        "headline": "Oil Prices Rally, Exxon Hits 16-Week Highs As Trump Vows 25% Tariffs On Any Country Buying Venezuelan Crude",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/regulations/25/03/44460897/oil-prices-rally-exxon-hits-16-week-highs-as-trump-vows-25-tariffs-on-any-country-buying-venezuelan-crude",
+        "datetime": "2025-03-24T15:48:20Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-03-30-angry-at-putin",
+    "date": "2025-03-30",
+    "title": "Trump 'very angry' at Putin, threatens Russian oil tariffs",
+    "summary": "Trump threatens secondary tariffs on Russian oil if Putin stalls on Ukraine, marking a sharp turn from the February de-escalation trade.",
+    "category": "sanctions",
+    "significance": 2,
+    "direction": "up",
+    "moves": {},
+    "articles": [
+      {
+        "headline": "Trump Threatens Russian Oil Tariffs, Says He's 'Very Angry' At Putin",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/global/25/03/44552961/trump-threatens-russian-oil-tariffs-says-hes-very-angry-at-putin",
+        "datetime": "2025-03-30T20:16:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-02-liberation-day-tariffs",
+    "date": "2025-04-02",
+    "title": "'Liberation Day': sweeping reciprocal tariffs announced",
+    "summary": "Trump unveils across-the-board reciprocal tariffs — 'worse than the worst case scenario' for analysts. Recession fears crush oil: USO drops ~7% the next day and keeps falling.",
+    "category": "tariffs",
+    "significance": 5,
+    "direction": "down",
+    "moves": {
+      "USO": 0.86,
+      "BNO": 0.81,
+      "XLE": 0.15,
+      "XOM": -0.31,
+      "CVX": -1.21,
+      "OXY": 0.28
+    },
+    "articles": [
+      {
+        "headline": "S&P 500 Futures, Crude Oil, Bitcoin Futures All Move Higher After President Trump Announces 10% Tariffs",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/04/44615637/s-p-500-futures-crude-oil-bitcoin-futures-all-move-higher-after-president-trump-announces-10-tariffs",
+        "datetime": "2025-04-02T20:17:43Z"
+      },
+      {
+        "headline": "US Stocks Likely To Open Lower Following Trump's Tariffs: 'Worse Than The Worst Case Scenario,' Says Analyst",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/market-summary/25/04/44623604/us-stock-likely-to-open-lower-following-trumps-tariffs-worse-than-the-worst-case-scenario-says-analyst",
+        "datetime": "2025-04-03T10:08:16Z"
+      },
+      {
+        "headline": "Global Markets Rattle With Trump's Tariff, Dollar Weakens, Oil Tanks - Global Markets Today While US Slept",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/25/04/44623918/global-markets-rattle-under-tariff-shock-asia-sinks-europe-tumbles-dollar-weakens-oil-tanks-global-markets-today-while-us-slept",
+        "datetime": "2025-04-03T10:32:17Z"
+      },
+      {
+        "headline": "Benzinga Market Summary: Market Falls After President Trump's Announcement Of Sweeping Reciprocal Tariffs, Oil Drops With Tariffs And After Eight OPEC+ Producers Accelerated Output Hikes, RH Feels Tariff Impact And Sinks After Q4 Earnings Miss, Stellantis Halts Plans To Open Plants In Mexico And Canada",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/04/44630166/benzinga-market-summary-market-falls-after-president-trumps-announcement-of-sweep",
+        "datetime": "2025-04-03T15:14:01Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-04-09-tariff-pause",
+    "date": "2025-04-09",
+    "title": "90-day tariff pause for allies; China isolated",
+    "summary": "Trump pauses the new tariffs for most countries while raising them on China. Risk assets and oil snap back hard — USO +6.7%.",
+    "category": "tariffs",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 6.69,
+      "BNO": 5.89,
+      "XLE": 7.74,
+      "XOM": 4.99,
+      "CVX": 6.65,
+      "OXY": 11.41
+    },
+    "articles": [
+      {
+        "headline": "Oil, Gas Stocks Jump After Trump Pauses Tariffs For U.S. Allies, Isolates China",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/trading-ideas/movers/25/04/44724489/oil-gas-stocks-jump-after-trump-pauses-tariffs-for-u-s-allies-isolates-china",
+        "datetime": "2025-04-09T21:08:29Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-01-iranian-oil-buyers",
+    "date": "2025-05-01",
+    "title": "'All purchases of Iranian oil must stop, NOW!'",
+    "summary": "Trump posts that any country buying Iranian oil or petrochemicals will be barred from doing business with the US. Crude jumps on the supply threat to China's imports.",
+    "category": "sanctions",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 1.51,
+      "BNO": 1.47,
+      "XLE": 0.37,
+      "XOM": 0.14,
+      "CVX": 0.15,
+      "OXY": 2.61
+    },
+    "articles": [
+      {
+        "headline": "Donald J. Trump Posts On Truth Social \"All purchases of Iranian Oil, or Petrochemical products, must stop, NOW! Any Country or person who buys ANY AMOUNT of OIL or PETROCHEMICALS from Iran will be subject to, immediately, Secondary Sanctions. They will not be allowed to do business with the United States of America in any way, shape, or form. ..\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/05/45147422/donald-j-trump-posts-on-truth-social-all-purchases-of-iranian-oil-or-petrochemica",
+        "datetime": "2025-05-01T18:27:11Z"
+      },
+      {
+        "headline": "Oil Prices Soar After Trump Threatens Sanctions On Iranian Crude Buyers: Is China On Top Of The List?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/regulations/25/05/45149446/oil-prices-soar-after-trump-threatens-sanctions-on-iranian-crude-buyers-is-china-on-top-of-the-list",
+        "datetime": "2025-05-01T19:57:07Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-05-13-saudi-visit",
+    "date": "2025-05-13",
+    "title": "Riyadh visit: $600B Saudi investment, olive branch to Iran",
+    "summary": "On his Gulf tour Trump signs a $600B Saudi investment package, lifts Syria sanctions and offers Iran an 'olive branch' — with a warning of 'maximum pressure and beyond' if rejected.",
+    "category": "geopolitics",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 2.94,
+      "BNO": 2.62,
+      "XLE": 1.42,
+      "XOM": 0.27,
+      "CVX": 0.52,
+      "OXY": 1.21
+    },
+    "articles": [
+      {
+        "headline": "President Trump And Saudi Crown Prince Sign Mineral And Chip Deals.",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/25/05/45375555/president-trump-and-saudi-crown-prince-sign-mineral-and-chip-deals",
+        "datetime": "2025-05-13T13:22:13Z"
+      },
+      {
+        "headline": "President Trump Announced Saudi Arabia's $600B Commitment To Invest In U.S.; DataVolt To Invest $20B In AI Data Centers And Energy Infrastructure In U.S.; Google, DataVolt, Oracle, Salesforce, AMD And Uber To Invest $80B",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/25/05/45378515/president-trump-announced-saudi-arabias-600b-commitment-to-invest-in-u-s-datavolt-to-invest-20b-in-a",
+        "datetime": "2025-05-13T14:15:54Z"
+      },
+      {
+        "headline": "Saudi Crown Prince Says We Hope For $600B Investments Opportunities And Hopefully Raised To $1 Trillion; Says What We Have Signed Today Is Part Of Larger Ambition; Says We Hope To Continue To Build With You President Trump",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/05/45382912/saudi-crown-prince-says-we-hope-for-600b-investments-opportunities-and-hopefully-raised-to-1-trillio",
+        "datetime": "2025-05-13T15:37:14Z"
+      },
+      {
+        "headline": "President Trump Speaking At Saudi-US Investment Forum Says Want To Make Deal With Iran; Says If Iran Rejects Olive Branch, We Will Have No Choice But To Inflict Maximum Pressure; Says Would Drive Iranian Oil Exports To Zero",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/05/45383898/president-trump-speaking-at-saudi-us-investment-forum-says-want-to-make-deal-with-iran-says-if-iran",
+        "datetime": "2025-05-13T16:06:42Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-13-israel-strikes-iran",
+    "date": "2025-06-13",
+    "title": "Israel strikes Iran; Trump: 'there's more to come'",
+    "summary": "Israel launches strikes on Iran's nuclear program with Trump's foreknowledge. Trump warns of more to come unless Iran deals. Oil spikes nearly 7% — the biggest jump since 2022.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "up",
+    "moves": {
+      "USO": 6.89,
+      "BNO": 6.77,
+      "XLE": 1.73,
+      "XOM": 2.18,
+      "CVX": 0.65,
+      "OXY": 3.78
+    },
+    "articles": [
+      {
+        "headline": "Global Markets Slide As Iran-Israel Conflict Heats Up, Oil Soars",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/market-summary/25/06/45922513/global-markets-slide-as-iran-israel-conflict-heats-up-oil-soars",
+        "datetime": "2025-06-13T11:21:38Z"
+      },
+      {
+        "headline": "President Trump, On Iran Strikes, Tells ABC \"there's more to come\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/06/45922578/president-trump-on-iran-strikes-tells-abc-theres-more-to-come",
+        "datetime": "2025-06-13T11:28:27Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social: 'Two months ago I gave Iran a 60 day ultimatum to \"make a deal.\" They should have done it! Today is day 61. I told them what to do, but they just couldn't get there. Now they have, perhaps, a second chance!'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/06/45922870/president-trump-posts-on-truth-social-two-months-ago-i-gave-iran-a-60-day-ultimat",
+        "datetime": "2025-06-13T11:36:56Z"
+      },
+      {
+        "headline": "President Trump Tells WSJ US Was Aware Of Israel's Plans To Attack Iran",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/06/45924871/president-trump-tells-wsj-us-was-aware-of-israels-plans-to-attack-iran",
+        "datetime": "2025-06-13T13:28:47Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-17-g7-early-exit",
+    "date": "2025-06-17",
+    "title": "Trump exits G7 early, weighs joining strikes on Iran",
+    "summary": "Trump leaves the G7 summit early for 'obvious reasons', convenes the Situation Room and posts that Iran's Supreme Leader is 'an easy target'. Oil and gold spike after hours.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 4.72,
+      "BNO": 4.66,
+      "XLE": 0.93,
+      "XOM": 1.35,
+      "CVX": 1.93,
+      "OXY": 1.43
+    },
+    "articles": [
+      {
+        "headline": "Trump Exits G7 Summit Early Citing 'Obvious Reasons' Amid Escalating Iran-Israel Conflict: Gold, Oil ETFs Spike In After-Hours Trading",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/25/06/45965629/trump-exits-g7-summit-early-citing-obvious-reasons-amid-escalating-iran-israel-conflict-gold-oil-etfs-spike-in-after-hours-trading",
+        "datetime": "2025-06-17T04:21:36Z"
+      },
+      {
+        "headline": "'Trump to hold Situation Room meeting on Iran'- Axios",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/06/45976335/trump-to-hold-situation-room-meeting-on-iran-axios",
+        "datetime": "2025-06-17T15:03:39Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social \"We know exactly where the so-called \"Supreme Leader\" is hiding. He is an easy target, but is safe there - We are not going to take him out, at least not for now. But we don't want missiles shot at civilians, or American soldiers. Our patience is wearing thin. ...\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/06/45979081/president-trump-posts-on-truth-social-we-know-exactly-where-the-so-called-supreme",
+        "datetime": "2025-06-17T16:30:39Z"
+      },
+      {
+        "headline": "'Trump considers strike on Iran ahead of crucial Situation Room meeting'- Axios",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/25/06/45979769/trump-considers-strike-on-iran-ahead-of-crucial-situation-room-meeting-axios",
+        "datetime": "2025-06-17T16:56:19Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-06-23-iran-ceasefire-drill-now",
+    "date": "2025-06-23",
+    "title": "Ceasefire announced after US strikes; 'DRILL, AND I MEAN NOW'",
+    "summary": "Days after US B-2s hit Fordow, Trump announces a 'complete and total' Israel–Iran ceasefire and orders the Energy Department to drill immediately. Oil gives back the entire war premium, USO -8%.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "down",
+    "moves": {
+      "USO": -8.07,
+      "BNO": -7.46,
+      "XLE": -3.3,
+      "XOM": -2.58,
+      "CVX": -1.8,
+      "OXY": -3.68
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says To The Department Of Energy: Drill And I Mean Now",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/06/46051456/president-trump-says-to-the-department-of-energy-drill-and-i-mean-now",
+        "datetime": "2025-06-23T13:41:57Z"
+      },
+      {
+        "headline": "President Trump Says On Truth Social ' I want to thank Iran for giving us early notice, which made it possible for no lives to be lost, and nobody to be injured. Perhaps Iran can now proceed to Peace and Harmony in the Region, and I will enthusiastically encourage Israel to do the same.'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/06/46061820/president-trump-says-on-truth-social-i-want-to-thank-iran-for-giving-us-early-notice-which-made-it-p",
+        "datetime": "2025-06-23T19:57:22Z"
+      },
+      {
+        "headline": "President Trump Says It Has Been Fully Agreed By And Between Israel And Iran That There Will Be A Complete And Total Ceasefire; For 12 Hours, At Which Point War Will Be Considered, Ended; : Officially, Iran Will Start Ceasefire And, Upon 12th Hour, Israel Will Start Ceasefire;  Upon 24th Hour, An Official End To 12 Day War; During Each Ceasefire, Other Side Will Remain Peaceful And Respectful",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/25/06/46064502/president-trump-says-it-has-been-fully-agreed-by-and-between-israel-and-iran-that-ther",
+        "datetime": "2025-06-23T22:06:51Z"
+      },
+      {
+        "headline": "Dow Futures Jump Over 200 Points As Trump Announces Ceasefire, But Iran Says 'No Agreement' — Crude Plunges",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/06/46066239/dow-futures-jump-over-200-points-as-trump-announces-ceasefire-but-iran-says-no-agreement-crude-plunges",
+        "datetime": "2025-06-24T02:29:25Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-14-russia-100-tariffs",
+    "date": "2025-07-14",
+    "title": "100% tariffs on Russia threatened within 50 days",
+    "summary": "Trump threatens 100% tariffs and secondary sanctions on Russia's oil buyers if no Ukraine deal within 50 days. The market reads the deadline as soft — oil actually slips.",
+    "category": "sanctions",
+    "significance": 2,
+    "direction": "down",
+    "moves": {
+      "USO": -2.16,
+      "BNO": -1.97,
+      "XLE": -1.1,
+      "XOM": -1.31,
+      "CVX": -2.36,
+      "OXY": -2.68
+    },
+    "articles": [
+      {
+        "headline": "Reuters Reports White House Official Says President Trump Means He Will Impose 100% Tariffs On Russia, Secondary Sanctions On Other Countries That Buy Oil From Russia If A Deal Isn't Struck In 50 Days",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/07/46396549/reuters-reports-white-house-official-says-president-trump-means-he-will-impose-10",
+        "datetime": "2025-07-14T15:40:42Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-24-chevron-venezuela-resumes",
+    "date": "2025-07-24",
+    "title": "Chevron allowed back into Venezuela",
+    "summary": "The administration reverses course and lets Chevron resume pumping Venezuelan oil, quietly adding supply back to the market.",
+    "category": "sanctions",
+    "significance": 2,
+    "direction": "down",
+    "moves": {
+      "USO": 1.08,
+      "BNO": 0.83,
+      "XLE": 0.71,
+      "XOM": 0.78,
+      "CVX": 1.77,
+      "OXY": 0.43
+    },
+    "articles": [
+      {
+        "headline": "'Trump Administration Greenlights Chevron to Resume Pumping Oil In Venezuela' - WSJ Exclusive",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/07/46609715/trump-administration-greenlights-chevron-to-resume-pumping-oil-in-venezuela-wsj-exclusive",
+        "datetime": "2025-07-24T16:32:49Z"
+      },
+      {
+        "headline": "Chevron Set To Restart Venezuela Oil Operations After Trump Reversal",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/large-cap/25/07/46626902/chevron-set-to-restart-venezuela-oil-operations-after-trump-reversal",
+        "datetime": "2025-07-25T11:07:39Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-07-30-russia-10-day-ultimatum",
+    "date": "2025-07-30",
+    "title": "Russia given 10 days to end the war; India tariffed over Russian oil",
+    "summary": "Trump shortens Russia's deadline to 10 days and slaps 25% tariffs on India for buying Russian crude, briefly pushing oil toward $70.",
+    "category": "sanctions",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 1.55,
+      "BNO": 1.31,
+      "XLE": -1.44,
+      "XOM": -0.87,
+      "CVX": -2.21,
+      "OXY": -2.31
+    },
+    "articles": [
+      {
+        "headline": "Trump To Russia: End Ukraine War In 10 Days Or Face Tariffs — Oil Approaches $70",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/25/07/46713772/trump-to-russia-end-ukraine-war-in-10-days-or-face-tariffs-oil-approaches-70",
+        "datetime": "2025-07-30T07:32:34Z"
+      },
+      {
+        "headline": "Trump Warns India Of 25% Tariffs As Trade Talks Stall Ahead Of August 1 Deadline",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/25/07/46714946/trump-warns-india-of-25-tariffs-as-trade-talks-stall-ahead-of-august-1-deadline",
+        "datetime": "2025-07-30T09:36:49Z"
+      },
+      {
+        "headline": "President Trump On Truth Social Criticizes India For Being Russia's Largest Buyer Of Energy, Says India Will Be Paying A Tariff Of 25%, Plus A Penalty, Starting On August First",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/07/46718648/president-trump-on-truth-social-criticizes-india-for-being-russias-largest-buyer-",
+        "datetime": "2025-07-30T12:13:43Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-09-16-europe-russian-oil",
+    "date": "2025-09-16",
+    "title": "Trump: Europe must stop buying Russian oil",
+    "summary": "Trump conditions new Russia sanctions on NATO unity and demands Europe (calling out Hungary and Slovakia) stop funding the war through Russian energy purchases.",
+    "category": "sanctions",
+    "significance": 2,
+    "direction": "up",
+    "moves": {
+      "USO": 1.94,
+      "BNO": 1.58,
+      "XLE": 1.68,
+      "XOM": 2.07,
+      "CVX": 1.42,
+      "OXY": 5.04
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says Zelenskiy Is Going To Have To Make A Deal, Europe Must Stop Buying Oil From Russia",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/09/47691268/president-trump-says-zelenskiy-is-going-to-have-to-make-a-deal-europe-must-stop-b",
+        "datetime": "2025-09-16T13:56:33Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-10-23-russia-oil-sanctions",
+    "date": "2025-10-23",
+    "title": "Sanctions hit Russian oil majors; Kremlin calls it 'an act of war'",
+    "summary": "Sweeping US sanctions on Russia's biggest oil companies spark a broad energy rally — and, the same week, Trump moves to open almost all of the US coast to offshore drilling.",
+    "category": "sanctions",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 3.77,
+      "BNO": 3.23,
+      "XLE": 1.34,
+      "XOM": 1.11,
+      "CVX": 0.64,
+      "OXY": 2.76
+    },
+    "articles": [
+      {
+        "headline": "China Slams Trump's Russia Sanctions, Kremlin Calls It 'An Act of War' As EU Unveils New Measures",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/25/10/48376847/china-slams-trumps-russia-sanctions-kremlin-calls-it-an-act-of-war-as-eu-unveils-new-measures",
+        "datetime": "2025-10-23T12:04:46Z"
+      },
+      {
+        "headline": "Trump's Sanctions On Russia Spark Oil Rally: 10 Energy Stocks Take Off",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/25/10/48378418/oil-prices-today-us-sanctions-russia-rosneft-lukoil-donald-trump-putin-xle-etf-energy-stocks",
+        "datetime": "2025-10-23T13:06:31Z"
+      },
+      {
+        "headline": "Russia's Putin Says A Sharp Decline In The Amount Of Russian Oil On The Market Will Lead To Price Increases; Says He Discussed With Trump The Impact Of Situation With Russian Oil Supplies On Global Prices, Including In U.S.; Says Russia And U.S. Have Many Areas For Cooperation",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/10/48384208/russias-putin-says-a-sharp-decline-in-the-amount-of-russian-oil-on-the-market-wil",
+        "datetime": "2025-10-23T15:45:10Z"
+      },
+      {
+        "headline": "Oil Stocks Rally On Trump's Russia Sanctions: What's Moving Markets Thursday?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/market-summary/25/10/48386632/markets-today-thursday-wall-street-oil-crude-rally-wti-trump-russia-sanctions-rosneft-lukoil-xle-etf-tesla",
+        "datetime": "2025-10-23T16:55:59Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-11-14-alaska-drilling",
+    "date": "2025-11-14",
+    "title": "Biden-era limits on Alaska oil drilling reversed",
+    "summary": "The administration reopens Alaska acreage to drilling as part of the supply push, while governors block the offshore plan in California and Florida.",
+    "category": "domestic-energy",
+    "significance": 2,
+    "direction": "down",
+    "moves": {
+      "USO": 2.19,
+      "BNO": 2.15,
+      "XLE": 1.7,
+      "XOM": 0.42,
+      "CVX": 1.31,
+      "OXY": 1.76
+    },
+    "articles": [
+      {
+        "headline": "Trump Admin Reverses Biden-Era Limitations On Alaska Oil Drilling: Governor Calls It 'Step In The Right Direction'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/25/11/48855406/trump-admin-reverses-biden-era-limitations-on-alaska-oil-drilling-governor-calls-it-step-in-the-right-direction",
+        "datetime": "2025-11-14T02:35:04Z"
+      }
+    ]
+  },
+  {
+    "id": "2025-12-17-venezuela-blockade",
+    "date": "2025-12-17",
+    "title": "'Total and complete' blockade of sanctioned Venezuelan oil tankers",
+    "summary": "Trump orders a naval blockade of sanctioned tankers in and out of Venezuela. Crude rises as betting markets put conflict odds above 50%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 2.74,
+      "BNO": 2.61,
+      "XLE": 2.21,
+      "XOM": 2.38,
+      "CVX": 1.89,
+      "OXY": 4.39
+    },
+    "articles": [
+      {
+        "headline": "President Trump Orders Total And Complete Blockade Of All Sanctioned Oil Tankers Going Into And Out Of Venezuela",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/12/49441347/president-trump-orders-total-and-complete-blockade-of-all-sanctioned-oil-tankers-going-into-and-out",
+        "datetime": "2025-12-17T09:08:01Z"
+      },
+      {
+        "headline": "Chevron Spokesperson Says Venezuela Operations Continue Without Disruption After Trump Orders Blockade",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/12/49441366/chevron-spokesperson-says-venezuela-operations-continue-without-disruption-after-trump-orders-blocka",
+        "datetime": "2025-12-17T09:08:57Z"
+      },
+      {
+        "headline": "Benzinga Market Summary: S&P Drops As Blue Owl Capital Reportedly Backs Out Of Oracle's Planned Data Center, Oil Rises As Trump Orders Blockade Of All Sanctioned Oil Tankers Going Into And Out Of Venezuela",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/25/12/49458806/benzinga-market-summary-s-p-drops-as-blue-owl-capital-reportedly-backs-out-of-ora",
+        "datetime": "2025-12-17T18:15:32Z"
+      },
+      {
+        "headline": "'Venezuelan Navy Escorts Vessels After Trump's Blockade Threat'- New York Times",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/25/12/49460880/venezuelan-navy-escorts-vessels-after-trumps-blockade-threat-new-york-times",
+        "datetime": "2025-12-17T19:28:03Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-03-venezuela-strike",
+    "date": "2026-01-03",
+    "title": "US carries out 'large scale strike' against Venezuela",
+    "summary": "Trump announces a large-scale military strike against Venezuela on Truth Social, upending the Maduro regime. Energy markets brace for a supply and control shake-up.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "up",
+    "moves": {},
+    "articles": [
+      {
+        "headline": "President Trump Posts On Truth Social 'The United States of America has successfully carried out a large scale strike against Venezuela and its leader, President Nicolas Maduro, who has been, along with his wife, captured and flown out of the Country. This operation was done in conjunction with U.S. Law Enforcement. Details to follow. There will be a News Conference today at 11 A.M., at Mar-a-Lago. ...'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/49679968/president-trump-posts-on-truth-social-the-united-states-of-america-has-successful",
+        "datetime": "2026-01-03T09:35:24Z"
+      },
+      {
+        "headline": "What To Expect From S&P 500 And Nasdaq On Monday After Trump's Venezuela Strike?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/futures/26/01/49682961/what-to-expect-from-sp-500-and-nasdaq-on-monday-after-trumps-venezuela-strike",
+        "datetime": "2026-01-05T01:40:03Z"
+      },
+      {
+        "headline": "Trump's White House Will Likely Demand A Cut Of Venezuela's Oil Windfall, Says Former US Envoy",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/latin-america/26/01/49683209/trumps-white-house-will-likely-demand-a-cut-of-venezuelas-oil-windfall-says-former-us-envoy",
+        "datetime": "2026-01-05T03:33:02Z"
+      },
+      {
+        "headline": "Trump's Venezuela Shockwave Could Tip Oil Markets — Energy ETFs Are On Alert",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/26/01/49696833/venezuela-shockwave-could-tip-oil-markets-energy-etfs-are-on-alert",
+        "datetime": "2026-01-05T15:50:58Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-08-venezuela-oil-500-tariff",
+    "date": "2026-01-08",
+    "title": "Venezuela's oil 'controlled by me'; 500% tariff plan for Russian-oil buyers",
+    "summary": "Trump claims Venezuela will hand the US 50 million barrels with proceeds 'controlled by me', and greenlights a 500% tariff plan to choke off Russian oil sales to China, India and Brazil. USO +4.1%.",
+    "category": "sanctions",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 4.06,
+      "BNO": 4.42,
+      "XLE": 3.15,
+      "XOM": 3.73,
+      "CVX": 2.61,
+      "OXY": 5.46
+    },
+    "articles": [
+      {
+        "headline": "Elizabeth Warren Says Oil Executives Know More About Trump's 'Secret' Venezuela Plan Than The American People: 'Worse Than You Thought'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/26/01/49773630/elizabeth-warren-says-oil-executives-know-more-about-trumps-secret-venezuela-plan-than-the-american-people-worse-than-you-thought",
+        "datetime": "2026-01-08T02:21:36Z"
+      },
+      {
+        "headline": "Trump's Venezuela Gamble Is Not A 'War For Oil,' Says Economist Paul Krugman: It Is A War For 'Oil Fantasies'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/01/49774376/trumps-venezuela-gamble-is-not-a-war-for-oil-says-economist-paul-krugman-it-is-a-war-for-oil-fantasies",
+        "datetime": "2026-01-08T06:07:41Z"
+      },
+      {
+        "headline": "'Trump Says U.S. Oversight Of Venezuela Could Last For Years' - New York Times",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/01/49775438/trump-says-u-s-oversight-of-venezuela-could-last-for-years-new-york-times",
+        "datetime": "2026-01-08T08:46:08Z"
+      },
+      {
+        "headline": "'Trump Team Works Up Sweeping Plan To Control Venezuelan Oil For Years To Come' - WSJ",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/01/49775526/trump-team-works-up-sweeping-plan-to-control-venezuelan-oil-for-years-to-come-wsj",
+        "datetime": "2026-01-08T08:56:57Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-12-iran-business-ban",
+    "date": "2026-01-12",
+    "title": "Doing business with Iran means losing US market access",
+    "summary": "As protests spread inside Iran, Trump posts that 'effective immediately' any country doing business with Iran cannot do business with the United States — max pressure returns at a new level.",
+    "category": "sanctions",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 1.23,
+      "BNO": 1.43,
+      "XLE": -0.71,
+      "XOM": -0.47,
+      "CVX": 0.14,
+      "OXY": -0.33
+    },
+    "articles": [
+      {
+        "headline": "Trump Weighs Military Action In Iran: Crude Rallies As Geopolitical Risk Returns To World's Busiest Oil Route",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/01/49833476/trump-weighs-military-action-in-iran-crude-rallies-as-geopolitical-risk-returns-to-worlds-busiest-oil-route",
+        "datetime": "2026-01-12T04:51:45Z"
+      },
+      {
+        "headline": "'Iran's foreign minister and Trump's envoy discussed protests, sources say'- Axios",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/01/49844459/irans-foreign-minister-and-trumps-envoy-discussed-protests-sources-say-axios",
+        "datetime": "2026-01-12T14:35:26Z"
+      },
+      {
+        "headline": "'White House Weighs Iran's Nuclear-Talks Offer as Trump Leans Toward Strikes'- WSJ",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/01/49856515/white-house-weighs-irans-nuclear-talks-offer-as-trump-leans-toward-strikes-wsj",
+        "datetime": "2026-01-12T19:20:23Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social \"Effective immediately, any Country doing business with the Islamic Republic of Iran will pay a Tariff of 25% on any and all business being done with the United States of America. This Order is final and conclusive. Thank you for your attention to this matter!\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/26/01/49861933/president-trump-posts-on-truth-social-effective-immediately-any-country-doing-business",
+        "datetime": "2026-01-12T21:50:13Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-01-29-energy-emergency-armada",
+    "date": "2026-01-29",
+    "title": "National emergency executive order; 'large armada' heads toward Iran",
+    "summary": "Trump signs a national-emergency executive order on energy and says an armada 'even larger than Venezuela' is heading toward Iran while insisting Tehran wants a deal.",
+    "category": "geopolitics",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 3.29,
+      "BNO": 3.11,
+      "XLE": 0.92,
+      "XOM": 2.13,
+      "CVX": 0.74,
+      "OXY": 1.32
+    },
+    "articles": [
+      {
+        "headline": "White House Announces President Trump Signed An Executive Order Declaring A National Emergency And Establishing A Process To Impose Tariffs On Goods From Countries That Sell Or Otherwise Provide Oil To Cuba",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/01/50253671/white-house-announces-president-trump-signed-an-executive-order-declaring-a-national-emergency-and-e",
+        "datetime": "2026-01-29T23:21:09Z"
+      },
+      {
+        "headline": "President Trump Says Large Armada Heading Toward Iran, Even Larger Than Venezuela; Iran Does Want To Make A Deal",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/01/50274040/president-trump-says-large-armada-heading-toward-iran-even-larger-than-venezuela-",
+        "datetime": "2026-01-30T17:19:58Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-02-18-diego-garcia",
+    "date": "2026-02-18",
+    "title": "Diego Garcia 'may be necessary'; strike odds spike to 74%",
+    "summary": "Trump says the Diego Garcia bomber base may be needed to 'eradicate a potential attack' as Iran ignores his red lines. Prediction-market strike odds surge and oil jumps almost 5%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 4.85,
+      "BNO": 4.69,
+      "XLE": 1.92,
+      "XOM": 3.07,
+      "CVX": 1.84,
+      "OXY": 2.55
+    },
+    "articles": [
+      {
+        "headline": "Vance: Iran Won't Acknowledge Trump's Red Lines As Strike Odds Spike To 74%",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/02/50687395/vance-iran-wont-acknowledge-trumps-red-lines-as-strike-odds-spike-to-74",
+        "datetime": "2026-02-18T14:43:09Z"
+      },
+      {
+        "headline": "President Trump Says Should Iran Decide Not To Make A Deal, It May Be Necessary For The United States To Use Diego Garcia",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/26/02/50698573/president-trump-says-should-iran-decide-not-to-make-a-deal-it-may-be-necessary-for-the",
+        "datetime": "2026-02-18T18:48:27Z"
+      },
+      {
+        "headline": "Trump Sends Iran Strike Odds Surging, Says Diego Garcia 'May Be Necessary To Eradicate A Potential Attack'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/02/50700954/trump-sends-iran-strike-odds-surging-says-diego-garcia-may-be-necessary-to-eradicate-a-potential-attack",
+        "datetime": "2026-02-18T20:03:55Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-02-big-wave",
+    "date": "2026-03-02",
+    "title": "War underway: 'the big wave is yet to come'",
+    "summary": "With the US now striking Iran, Trump tells CNN the 'big wave' of the war is still ahead and muses about Iran's succession plan. Oil gains over 6%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 6.39,
+      "BNO": 7.27,
+      "XLE": 2.0,
+      "XOM": 1.13,
+      "CVX": 1.52,
+      "OXY": 2.13
+    },
+    "articles": [
+      {
+        "headline": "'Trump Tells CNN The \"Big Wave\" Is Yet To Come In War With Iran'- CNN",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/26/03/50969255/trump-tells-cnn-the-big-wave-is-yet-to-come-in-war-with-iran-cnn",
+        "datetime": "2026-03-02T15:27:18Z"
+      },
+      {
+        "headline": "President Trump Speaks On Iran As He Awards Medal Of Honor To 3 U.S. Soldiers; Says This Was Our Last Best Chance To Strike; Objectives Are Clear, Including Destroying Missile Capacity; Ensuring They Cannot Obtain Nuclear Weapon;  Ensuring It Cannot Fund Or Direct Armies Outside Their Borders; Have Knocked Out 10 Ships; We Will Easily Prevail; We Are Ahead Of Our Time Projections; We Projected 4-5 Weeks But Can Go Longer",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/03/50973819/president-trump-speaks-on-iran-as-he-awards-medal-of-honor-to-3-u-s-soldiers-says",
+        "datetime": "2026-03-02T16:55:27Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-06-if-they-rise-they-rise",
+    "date": "2026-03-06",
+    "title": "Oil at $88: 'If they rise, they rise'",
+    "summary": "Trump shrugs off $88 oil as his team downplays a Treasury oil-futures trading scandal. Crude rips 13% higher in the largest one-day move of the war so far.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "up",
+    "moves": {
+      "USO": 12.94,
+      "BNO": 9.22,
+      "XLE": 0.16,
+      "XOM": 0.3,
+      "CVX": 0.02,
+      "OXY": 1.78
+    },
+    "articles": [
+      {
+        "headline": "'Trump Team Downplays Treasury Oil Futures Trades As Prices Surge' - Bloomberg",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51089713/trump-team-downplays-treasury-oil-futures-trades-as-prices-surge-bloomberg",
+        "datetime": "2026-03-06T07:47:52Z"
+      },
+      {
+        "headline": "Trump Shrugs Off Oil Prices At $88: 'If They Rise, They Rise'—What Do Prediction Markets Say?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/03/51095721/trump-shrugs-off-oil-prices-at-88-if-they-rise-they-rise-what-do-prediction-markets-say",
+        "datetime": "2026-03-06T14:25:12Z"
+      },
+      {
+        "headline": "Shocker From Mother Of All Reports; Oil Traders Defy President Trump; Recession Fear Pokes Ugly Head",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/Opinion/26/03/51101601/shocker-from-mother-of-all-reports-oil-traders-defy-president-trump-recession-fear-pokes-ugly-head",
+        "datetime": "2026-03-06T16:23:20Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-12-higher-oil-makes-money",
+    "date": "2026-03-12",
+    "title": "'When oil prices go up, we make a lot of money'; SPR released",
+    "summary": "Trump reframes the price spike as a win for the top-producer US while the Energy Department releases strategic reserves to supply Asia. Oil still jumps almost 10%.",
+    "category": "domestic-energy",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 9.57,
+      "BNO": 9.56,
+      "XLE": 0.93,
+      "XOM": 1.29,
+      "CVX": 2.7,
+      "OXY": 5.09
+    },
+    "articles": [
+      {
+        "headline": "President Trump On Truth: The United States is the largest Oil Producer in the World, by far, so when oil prices go up, we make a lot of money",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/03/51211882/president-trump-on-truth-the-united-states-is-the-largest-oil-producer-in-the-wor",
+        "datetime": "2026-03-12T13:19:54Z"
+      },
+      {
+        "headline": "U.S. Energy Secretary Wright Says Release Of Oil Reserves Is In Part About Ensuring Near-Term Supply In Asia; President Trump Is Concerned About Rising Energy Prices; U.S. Plans To Have More Barrels Of Oil In Strategic Reserve A Year From Now, U.S. Reserve Currently Has 415M Barrels In Storage - Fox News Interview",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51214061/u-s-energy-secretary-wright-says-release-of-oil-reserves-is-in-part-about-ensuring-near-term-supply",
+        "datetime": "2026-03-12T14:11:10Z"
+      },
+      {
+        "headline": "Trump Says Higher Oil Means US Makes 'A Lot Of Money' – Markets Disagree",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/03/51215086/trump-oil-prices-windfall-markets-disagree-hormuz-crisis-iran",
+        "datetime": "2026-03-12T14:35:17Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-23-productive-talks-pause",
+    "date": "2026-03-23",
+    "title": "'Very good and productive' talks with Iran; 5-day strike pause",
+    "summary": "Trump announces productive US–Iran talks and orders a five-day pause on strikes — which Iranian media promptly deny. Oil plunges 9% on the de-escalation headline.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "down",
+    "moves": {
+      "USO": -8.95,
+      "BNO": -9.52,
+      "XLE": 0.54,
+      "XOM": 0.91,
+      "CVX": 1.73,
+      "OXY": -0.66
+    },
+    "articles": [
+      {
+        "headline": "Trump Announced US And Iran Held Very Good And Productive Talks Toward Complete Resolution Of Middle East Hostilities, Orders 5 Day Pause On Military Strikes Against Iranian Energy Infrastructure Pending Discussions",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51401142/trump-announced-us-and-iran-held-very-good-and-productive-talks-toward-complete-resolution-of-middle",
+        "datetime": "2026-03-23T11:10:20Z"
+      },
+      {
+        "headline": "'Trump Postpones Strikes Against Iran Power For Five Days; The President Had Threatened A 48-Hour Ultimatum To 'fully Open' The Vital Strait Of Hormuz' - Financial Post",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/03/51403426/trump-postpones-strikes-against-iran-power-for-five-days-the-president-had-threat",
+        "datetime": "2026-03-23T12:45:15Z"
+      },
+      {
+        "headline": "President Trump On Iran Says We Have Had Strong Talks; We'll See Where Talks Lead;  Have Major Points Of Agreement; They Want To Make A Deal, We Want To Make A Deal Too; Will Talk Today Probably By Phone; Hope To Meet Soon",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51405753/president-trump-on-iran-says-we-have-had-strong-talks-well-see-where-talks-lead-have-major-points-of",
+        "datetime": "2026-03-23T13:47:04Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-27-hormuz-94-closed",
+    "date": "2026-03-27",
+    "title": "Talks 'going very well' but Strait of Hormuz is 94% closed",
+    "summary": "Trump says negotiations are going well even as Hormuz — the corridor for a fifth of global oil — is nearly shut. The supply reality beats the diplomacy: crude +6%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 5.92,
+      "BNO": 4.25,
+      "XLE": 1.69,
+      "XOM": 3.36,
+      "CVX": 1.62,
+      "OXY": 1.49
+    },
+    "articles": [
+      {
+        "headline": "Trump Says Iran Talks 'Going Very Well' But Strait Of Hormuz Is 94% Closed",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/03/51507454/trump-iran-talks-hormuz-94-percent-closed-oil-110",
+        "datetime": "2026-03-27T13:39:48Z"
+      },
+      {
+        "headline": "President Trump On Iran Says They Are Negotiating; Iran Has To Open Up Strait Of Hormuz",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51525564/president-trump-on-iran-says-they-are-negotiating-iran-has-to-open-up-strait-of-hormuz",
+        "datetime": "2026-03-27T21:46:08Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-03-30-destroy-iran-oil-sector",
+    "date": "2026-03-30",
+    "title": "Threat to destroy Iran's entire oil sector; crude hits $100",
+    "summary": "With a new 'more reasonable regime' supposedly in discussions, Trump threatens to destroy Iran's oil infrastructure outright. WTI crosses $100 for the first time in the conflict.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 4.53,
+      "BNO": 2.45,
+      "XLE": -0.96,
+      "XOM": 0.28,
+      "CVX": -0.21,
+      "OXY": 1.41
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says The United States Of America Is In Serious Discussions With A New, And More Reasonable, Regime To End Our Military Operations In Iran; Will Completely Obliterating All Of Iran's Electric Generating Plants, Oil Wells And Kharg Island If Deal Not Reached;",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51535252/president-trump-says-the-united-states-of-america-is-in-serious-discussions-with-a-new-and-more-reas",
+        "datetime": "2026-03-30T11:47:35Z"
+      },
+      {
+        "headline": "Crude Hits $100―Trump Just Threatened To Destroy Iran's Entire Oil Sector",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/03/51536176/trump-threatens-iran-oil-wells-kharg-island-wti-100-2026",
+        "datetime": "2026-03-30T12:16:20Z"
+      },
+      {
+        "headline": "Israel Proposes To Trump Striking Energy Infrastructure In Iran To Accelerate The Collapse Of The Regime",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/03/51547355/israel-proposes-to-trump-striking-energy-infrastructure-in-iran-to-accelerate-the-collapse-of-the-re",
+        "datetime": "2026-03-30T17:21:21Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-02-stone-age",
+    "date": "2026-04-02",
+    "title": "'Stone Age' for Iran: strikes to continue 'two to three weeks'",
+    "summary": "Trump vows continued bombing and declares America 'totally independent' of Middle East oil as Iran tolls ships through Hormuz. Oil tops $110; USO surges 11% with the futures–equities divergence at a 20-year record.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "up",
+    "moves": {
+      "USO": 11.15,
+      "BNO": 7.53,
+      "XLE": 0.47,
+      "XOM": -0.06,
+      "CVX": 0.79,
+      "OXY": 1.19
+    },
+    "articles": [
+      {
+        "headline": "Iran Cashes In On Strait Of Hormuz With Tolls As Trump Declares America 'Totally Independent' Of Middle East Oil",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/26/04/51618037/iran-leverages-strait-of-hormuz-for-cash-trump-america-independent-oil",
+        "datetime": "2026-04-02T06:46:02Z"
+      },
+      {
+        "headline": "Trump Vows Strikes For 'Two To Three Weeks' More On Iran: Crude ETFs USO, BNO Surge As Oil Futures-SPY Divergence Hit 20-Year Record",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/26/04/51618237/trump-vows-strikes-for-two-to-three-weeks-more-on-iran-crude-etfs-uso-bno-surge-as-oil-futures-spy-divergence-hit-20-year-record",
+        "datetime": "2026-04-02T07:15:43Z"
+      },
+      {
+        "headline": "Oil Tops $110 As Trump Vows 'Stone Age' For Iran: 5 Stocks Hit Hardest On Thursday",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/04/51631069/oil-tops-110-trump-iran-stone-age-travel-stocks-tumble",
+        "datetime": "2026-04-02T16:11:39Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-08-ceasefire-talks-crash",
+    "date": "2026-04-08",
+    "title": "Iran ceasefire talks: oil plunges 17%",
+    "summary": "Trump posts that the US 'will work closely with Iran', floats tariff and sanctions relief and even a Hormuz 'joint venture'. The war premium evaporates — the biggest oil crash of the conflict.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "down",
+    "moves": {
+      "USO": -9.78,
+      "BNO": -10.28,
+      "XLE": -3.51,
+      "XOM": -4.69,
+      "CVX": -4.29,
+      "OXY": -5.04
+    },
+    "articles": [
+      {
+        "headline": "President Trump On Social Media Posts \"The United States will work closely with Iran, which we have determined has gone through what will be a very productive Regime Change! There will be no enrichment of Uranium, and the United States will, working with Iran, dig up and remove all of the deeply buried (B-2 Bombers) Nuclear 'Dust.'\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/26/04/51699761/president-trump-on-social-media-posts-the-united-states-will-work-closely-with-iran-which-we-have-de",
+        "datetime": "2026-04-08T11:31:51Z"
+      },
+      {
+        "headline": "Oil Plunges 17% On Trump, Iran Ceasefire Talks — 7 War-Battered Stocks Surge Higher",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/51701516/oil-crash-iran-ceasefire-trump-stocks-rally-2026",
+        "datetime": "2026-04-08T12:43:04Z"
+      },
+      {
+        "headline": "UPDATE: Reported Earlier, 'Trump suggests 'joint venture' with Iran in Strait of Hormuz' - ABC News",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/04/51705148/update-reported-earlier-trump-suggests-joint-venture-with-iran-in-strait-of-hormu",
+        "datetime": "2026-04-08T14:04:34Z"
+      },
+      {
+        "headline": "Crude Oil Futures Plunge 13% On Trump's 2-Week Iran Truce: Are Energy ETFs Headed For A Reversal?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/etfs/sector-etfs/26/04/51705291/crude-oil-futures-plunge-13-on-trumps-2-week-iran-truce-are-energy-etfs-headed-for-a-reversal",
+        "datetime": "2026-04-08T14:06:41Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-17-hormuz-reopens",
+    "date": "2026-04-17",
+    "title": "'Strait of Hormuz is completely open and ready for business'",
+    "summary": "Trump declares Hormuz open with Iranian mines being cleared 'with the help of the U.S.A.' and says Iran agreed never to close the strait again. Crude drops another 8%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "down",
+    "moves": {
+      "USO": -7.79,
+      "BNO": -7.36,
+      "XLE": -2.76,
+      "XOM": -3.65,
+      "CVX": -2.21,
+      "OXY": -5.42
+    },
+    "articles": [
+      {
+        "headline": "President Trump On Truth Social Says Strait Of Hormuz Is Completely Open And Ready For Business And Full Passage; Says Naval Blockade Will Remain In Full Force And Effect As It Pertains To Iran, Only, Until Such Time As Our Transaction With Iran Is 100% Complete; Process Should Go Very Quickly In That Most Of Points Are Already Negotiated",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/51882249/president-trump-on-truth-social-says-strait-of-hormuz-is-completely-open-and-ready-for-business-and",
+        "datetime": "2026-04-17T13:34:35Z"
+      },
+      {
+        "headline": "President Trump On Truth Social Says Iran Has Agreed To Never Close The Strait Of Hormuz Again",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/51886202/president-trump-on-truth-social-says-iran-has-agreed-to-never-close-the-strait-of-hormuz-again",
+        "datetime": "2026-04-17T14:42:57Z"
+      },
+      {
+        "headline": "President Trump Says U.S. Will Keep Blockade Of Strait Of Hormuz In Place Until Deal With Iran Is Finalized; We Are Working With Iran To Get The Mines Out Of The Strait; No Money Would Be Exchanging Hands As Part Of Potential Deal With Iran; U.S. Will Work With Iran To Recover Its Enriched Uranium And Will Bring It Back To The U.S.; We Will Go In At A Leisurely Pace To Recover Uranium; There Will Probably Be More Talks This Weekend About An Iran Deal; Says Once A Deal Is Reached He Might Go To Islamabad",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/04/51888920/president-trump-says-u-s-will-keep-blockade-of-strait-of-hormuz-in-place-until-de",
+        "datetime": "2026-04-17T15:42:48Z"
+      },
+      {
+        "headline": "Trump Says He's 'Permanently Opening' Hormuz, But Do Prediction Markets Agree?",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/04/51892186/trump-says-hes-permanently-opening-hormuz-but-do-prediction-markets-agree",
+        "datetime": "2026-04-17T16:58:13Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-21-expect-to-be-bombing",
+    "date": "2026-04-21",
+    "title": "'I expect to be bombing' — truce extension ruled out",
+    "summary": "Live on CNBC Trump says he expects to resume bombing Iran and claims total control of Hormuz as the ceasefire clock runs out. Oil rebounds nearly 6%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 5.71,
+      "BNO": 5.52,
+      "XLE": 1.45,
+      "XOM": 0.46,
+      "CVX": 1.49,
+      "OXY": 3.4
+    },
+    "articles": [
+      {
+        "headline": "Live On CNBC: President Trump Claims 'We Totally Control the Strait of Hormuz'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/51936085/live-on-cnbc-president-trump-claims-we-totally-control-the-strait-of-hormuz",
+        "datetime": "2026-04-21T12:35:29Z"
+      },
+      {
+        "headline": "Live On CNBC: Trump Says 'I Expect To Be Bombing' Iran",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/51936303/live-on-cnbc-trump-says-i-expect-to-be-bombing-iran",
+        "datetime": "2026-04-21T12:38:32Z"
+      },
+      {
+        "headline": "'Trump Says Iran Truce Extension Unlikely, Hormuz to Stay Blocked' - Bloomberg News",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/04/51916538/trump-says-iran-truce-extension-unlikely-hormuz-to-stay-blocked-bloomberg-news",
+        "datetime": "2026-04-20T14:58:35Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-04-29-extended-blockade",
+    "date": "2026-04-29",
+    "title": "Extended blockade: Iran 'choking like a stuffed pig'",
+    "summary": "Trump tells aides to prepare for a long naval blockade of Iran, rejects Tehran's offer, and meets oil CEOs about the war's energy fallout. Crude +8%.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 7.9,
+      "BNO": 6.85,
+      "XLE": 2.29,
+      "XOM": 2.73,
+      "CVX": 2.05,
+      "OXY": 3.67
+    },
+    "articles": [
+      {
+        "headline": "'Trump Tells Aides to Prepare for Extended Blockade of Iran' - WSJ",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/52119445/trump-tells-aides-to-prepare-for-extended-blockade-of-iran-wsj",
+        "datetime": "2026-04-29T08:44:07Z"
+      },
+      {
+        "headline": "'No More Mr. Nice Guy': Trump Tells Iran To 'Get Smart Soon' As Deal Talks Stall",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/26/04/52124212/no-more-mr-nice-guy-trump-tells-iran-to-get-smart-soon-as-deal-talks-stall",
+        "datetime": "2026-04-29T11:53:30Z"
+      },
+      {
+        "headline": "President Trump Tells Israel News 12 \"I Will Not Lift The Naval Blockade Without A Deal That Includes The Nuclear Program\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/04/52136847/president-trump-tells-israel-news-12-i-will-not-lift-the-naval-blockade-without-a",
+        "datetime": "2026-04-29T15:49:55Z"
+      },
+      {
+        "headline": "'Trump rejects Iran's offer, says blockade stays until nuclear deal' - Axios Exclusive",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/04/52137294/trump-rejects-irans-offer-says-blockade-stays-until-nuclear-deal-axios-exclusive",
+        "datetime": "2026-04-29T15:57:31Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-06-hormuz-open-to-all",
+    "date": "2026-05-06",
+    "title": "'Hormuz will be open to all if Iran agrees' — oil crashes 8%",
+    "summary": "A peace-framed post ('if they don't agree, the bombing starts') sends crude down 8% — amid scrutiny of a $920M oil short placed minutes before the announcement.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "down",
+    "moves": {
+      "USO": -7.09,
+      "BNO": -7.99,
+      "XLE": -4.12,
+      "XOM": -4.0,
+      "CVX": -3.88,
+      "OXY": -7.11
+    },
+    "articles": [
+      {
+        "headline": "'Trump Tells Post 'Too Soon' To Prep For Iran Peace Signing After Reports Deal Near' - New York Post",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/05/52318337/trump-tells-post-too-soon-to-prep-for-iran-peace-signing-after-reports-deal-near-",
+        "datetime": "2026-05-06T12:18:24Z"
+      },
+      {
+        "headline": "Trump Says Hormuz Will Be 'Open To All' If Iran Agrees, Oil Crashes 8%",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/equities/26/05/52319766/oil-crash-trump-strait-hormuz-open-to-all-iran-deal",
+        "datetime": "2026-05-06T13:00:35Z"
+      },
+      {
+        "headline": "Trump Threatens 'Much Higher Level Of Bombing,' But The Real Bombshell Is The $920M Oil Short Minutes Before The Announcement",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/prediction-markets/26/05/52331720/trump-threatens-much-higher-level-of-bombing-but-the-real-bombshell-is-the-920m-oil-short-minutes-before-the-announcement",
+        "datetime": "2026-05-06T16:00:56Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-05-20-venezuela-oil-texas",
+    "date": "2026-05-20",
+    "title": "Venezuelan oil flows to Texas as supertankers cross reopened Hormuz",
+    "summary": "Trump says seized Venezuelan crude is arriving in Texas, Louisiana and Alaska while supertankers cross the strait — supply relief that outweighs his 'hit Iran even harder' talk. Oil -6%.",
+    "category": "opec",
+    "significance": 3,
+    "direction": "down",
+    "moves": {
+      "USO": -5.68,
+      "BNO": -5.39,
+      "XLE": -2.43,
+      "XOM": -3.86,
+      "CVX": -3.0,
+      "OXY": -3.01
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says Only Question On Iran Is Do We Finish It Up Or Do They Sign Document; We May Have To Hit Iran Even Harder, But Maybe Not",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/05/52697690/president-trump-says-only-question-on-iran-is-do-we-finish-it-up-or-do-they-sign-",
+        "datetime": "2026-05-20T16:25:31Z"
+      },
+      {
+        "headline": "President Trump Says Venezuelan Oil Coming To Texas, Louisiana And Alaska",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/05/52697783/president-trump-says-venezuelan-oil-coming-to-texas-louisiana-and-alaska",
+        "datetime": "2026-05-20T16:28:01Z"
+      },
+      {
+        "headline": "Benzinga Market Summary: S&P Climbs Ahead Of Nvidia Earnings And FOMC Minutes, Crude Falls In Response To Supertankers Crossing The Strait And President Trump's Comments",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/quote/USO",
+        "datetime": "2026-05-20T16:35:23Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-01-dont-care-negotiations",
+    "date": "2026-06-01",
+    "title": "'I don't care' if Iran negotiations are over",
+    "summary": "Trump tells CNBC he isn't worried about oil prices if Iran blocks Hormuz again, while Truth Social posts insist talks continue 'at a rapid pace'. Oil pops 5% on the brinkmanship.",
+    "category": "geopolitics",
+    "significance": 3,
+    "direction": "up",
+    "moves": {
+      "USO": 4.97,
+      "BNO": 3.76,
+      "XLE": 1.79,
+      "XOM": 2.84,
+      "CVX": 1.85,
+      "OXY": 4.04
+    },
+    "articles": [
+      {
+        "headline": "Trump Tells CNBC 'I Don't Care' If Iran Negotiations Are Over; Says He Is Not Worried About Oil Prices If Iran Blocks Strait Of Hormuz",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/06/52916309/trump-tells-cnbc-i-dont-care-if-iran-negotiations-are-over-says-he-is-not-worried",
+        "datetime": "2026-06-01T17:06:01Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social \"I had a very productive call with Prime Minister Bibi Netanyahu, of Israel, and there will be no Troops going to Beirut, and any Troops that are on their way, have already been turned back. Likewise, through highly placed Representatives, I had a very good call with Hezbollah, and they agreed that all shooting will stop — That Israel will not attack them, and they will not attack Israel...\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/06/52917331/president-trump-posts-on-truth-social-i-had-a-very-productive-call-with-prime-min",
+        "datetime": "2026-06-01T17:31:19Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social \"Talks are continuing, at a rapid pace, with the Islamic Republic of Iran. Thank you for your attention to this matter!\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/06/52917954/president-trump-posts-on-truth-social-talks-are-continuing-at-a-rapid-pace-with-t",
+        "datetime": "2026-06-01T17:45:36Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-16-hormuz-peace-deal",
+    "date": "2026-06-16",
+    "title": "Hormuz peace deal: strait 'fully open by Friday'",
+    "summary": "Trump announces the strait will fully reopen under a deal that lets Tehran immediately sell oil. Goldman cuts its Brent target to $80 and the war premium unwinds for good.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "down",
+    "moves": {
+      "USO": -4.74,
+      "BNO": -4.69,
+      "XLE": -0.34,
+      "XOM": 0.67,
+      "CVX": -0.16,
+      "OXY": -1.45
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says Will Have The Strait Of Hormuz Fully Open By Friday",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/06/53219881/president-trump-says-will-have-the-strait-of-hormuz-fully-open-by-friday",
+        "datetime": "2026-06-16T12:30:04Z"
+      },
+      {
+        "headline": "Trump's Hormuz Peace Deal Sends Oil Forecasts Lower: Goldman Cuts Brent Target To $80",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/06/53221311/goldman-sachs-cuts-brent-oil-forecast-80-hormuz-deal-trump",
+        "datetime": "2026-06-16T13:01:42Z"
+      },
+      {
+        "headline": "'The Trump-Iran Deal Allows Tehran to Immediately Sell Oil' - Wall Street Journal",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/06/53228955/the-trump-iran-deal-allows-tehran-to-immediately-sell-oil-wall-street-journal",
+        "datetime": "2026-06-16T15:51:34Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-06-24-doj-big-oil-probe",
+    "date": "2026-06-24",
+    "title": "DOJ ordered to probe Big Oil over pump prices",
+    "summary": "With crude down but gasoline still at $3.92, Trump orders a Justice Department investigation into oil companies 'gouging' Americans: 'Gasoline prices better start dropping'. Energy equities sink.",
+    "category": "domestic-energy",
+    "significance": 4,
+    "direction": "down",
+    "moves": {
+      "USO": -4.47,
+      "BNO": -4.23,
+      "XLE": -1.63,
+      "XOM": -2.03,
+      "CVX": -2.57,
+      "OXY": -2.18
+    },
+    "articles": [
+      {
+        "headline": "Trump Orders DOJ Probe Into Big Oil, Says Americans Are Being 'Gouged' At The Pump: 'Gasoline Prices Better Start...'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/26/06/60062541/trump-orders-doj-probe-into-big-oil-says-americans-are-being-gouged-at-the-pump-gasoline-prices-better-start",
+        "datetime": "2026-06-24T07:00:47Z"
+      },
+      {
+        "headline": "President Trump Posts On Truth Social \"The big Oil Companies are not dropping their price at the pump commensurate with the sharply lower prices they are paying for Oil. Those prices are dropping like a rock! In other words, customers are being “gouged.” I have instructed the DOJ to immediately start looking into this. Gasoline prices better start going down a lot faster than what I’m seeing! President DJT\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/06/60062572/president-trump-posts-truth-social-big-oil-companies-are-not-dropping-their-price-pump-commensurate-",
+        "datetime": "2026-06-24T07:02:47Z"
+      },
+      {
+        "headline": "Trump Blames Big Oil For $3.92 Gas, But Paul Krugman Warns Relief Won't Be Quick: 'It Drifts Down Like Feathers'",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/06/60064959/trump-blames-big-oil-for-3-92-gas-but-paul-krugman-warns-relief-wont-be-quick-it-drifts-down-like-feathers",
+        "datetime": "2026-06-24T11:03:35Z"
+      }
+    ]
+  }
+]

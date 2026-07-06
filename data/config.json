@@ -1,0 +1,24 @@
+{
+  "description": "Configuration for the Orange Man Effect dataset: which tickers we track and how news is filtered.",
+  "backfill_start": "2025-01-01",
+  "tickers": [
+    { "symbol": "USO", "name": "United States Oil Fund (WTI)", "kind": "etf", "color_slot": 1 },
+    { "symbol": "BNO", "name": "United States Brent Oil Fund", "kind": "etf", "color_slot": 2 },
+    { "symbol": "XLE", "name": "Energy Select Sector SPDR", "kind": "etf", "color_slot": 3 },
+    { "symbol": "XOM", "name": "Exxon Mobil", "kind": "stock", "color_slot": 4 },
+    { "symbol": "CVX", "name": "Chevron", "kind": "stock", "color_slot": 5 },
+    { "symbol": "OXY", "name": "Occidental Petroleum", "kind": "stock", "color_slot": 6 }
+  ],
+  "news_filter": {
+    "must_match": ["\\btrump\\b"],
+    "note": "Case-insensitive regex applied to headline + summary of articles tagged with any tracked symbol."
+  },
+  "event_categories": [
+    { "id": "sanctions", "label": "Sanctions & Iran" },
+    { "id": "tariffs", "label": "Tariffs & Trade" },
+    { "id": "opec", "label": "OPEC & Supply" },
+    { "id": "domestic-energy", "label": "Domestic Energy Policy" },
+    { "id": "geopolitics", "label": "Geopolitics & Conflict" },
+    { "id": "other", "label": "Other" }
+  ]
+}
