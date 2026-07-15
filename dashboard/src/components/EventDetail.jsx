@@ -3,8 +3,13 @@ import { loadNewsForDate } from '../lib/data.js'
 import { fmtDate, fmtPct, moveClass } from '../lib/format.js'
 import IntradayChart from './IntradayChart.jsx'
 
-export default function EventDetail({ event, model }) {
+export default function EventDetail({ event, model, onSelect }) {
   const config = model.config
+  // Prev/next within the currently filtered timeline (chronological order).
+  const ordered = model.visibleEvents
+  const idx = event ? ordered.findIndex((e) => e.id === event.id) : -1
+  const prev = idx > 0 ? ordered[idx - 1] : null
+  const next = idx >= 0 && idx < ordered.length - 1 ? ordered[idx + 1] : null
   const [moreNews, setMoreNews] = useState([])
   const [showAll, setShowAll] = useState(false)
 
@@ -41,7 +46,31 @@ export default function EventDetail({ event, model }) {
 
   return (
     <>
-      <h2>Event detail</h2>
+      <div className="detail-head">
+        <h2>Event detail</h2>
+        <span className="nav-btns">
+          <button
+            type="button"
+            className="icon-btn"
+            disabled={!prev}
+            onClick={() => prev && onSelect(prev.id)}
+            aria-label="Previous event"
+            title={prev ? `${prev.date} — ${prev.title}` : 'No earlier event in filter'}
+          >
+            ‹ Older
+          </button>
+          <button
+            type="button"
+            className="icon-btn"
+            disabled={!next}
+            onClick={() => next && onSelect(next.id)}
+            aria-label="Next event"
+            title={next ? `${next.date} — ${next.title}` : 'No later event in filter'}
+          >
+            Newer ›
+          </button>
+        </span>
+      </div>
       <div className="body">
         <div className="d-date">{fmtDate(event.date)}</div>
         <div className="d-title">{event.title}</div>

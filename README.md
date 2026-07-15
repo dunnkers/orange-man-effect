@@ -30,15 +30,24 @@ the exact moment the news broke.
   - `intraday/<event-id>.json` — 5-minute bars for all tickers from 1 day
     before to 3 days after each event's news-break moment, plus computed
     +1h/+4h/+1d/+3d reactions (compact JSON; these files are bulky)
+  - `analytics.json` — precomputed event-study dataset: each event's hourly
+    reaction path (-6h..+72h, % vs pre-news price) per ticker, powering the
+    dashboard's Impact lab
 - **`scripts/`** — stdlib-only Python: `fetch_prices.py`, `fetch_news.py` and
   `fetch_intraday.py` (idempotent, resume from last stored state),
   `validate_data.py` (schema check before committing), `curate_events.py`
   (the initial backfill's editorial event list, kept as a record)
-- **`dashboard/`** — Vite + React SPA built on Recharts. Drag-to-zoom price
-  chart with crosshair tooltip and clickable event markers (orange, sized by
-  significance), ticker compare mode (indexed to 100), date-range/category/
-  significance filters, and an event detail panel with source links and a
-  minute-level reaction chart anchored at the moment the news broke.
+- **`dashboard/`** — Vite + React SPA built on Recharts, two views:
+  - *Timeline*: drag-to-zoom price chart with crosshair tooltip and clickable
+    event markers (orange, sized by significance), ticker compare mode
+    (indexed to 100), date-range/category/significance filters, and an event
+    detail panel with source links, prev/next navigation and a minute-level
+    reaction chart anchored at the moment the news broke.
+  - *Impact lab*: the aggregate answer — every event's reaction path aligned
+    at t0 with median + interquartile band, event-day vs. quiet-day
+    volatility ratio, direction hit-rate, category impact ranking, and
+    significance-vs-realized-move scatter. All scoped by the same filters.
+  - State is shareable via URL hash (`#v=impact&e=<event-id>`).
 - **`.github/workflows/deploy-pages.yml`** — builds the dashboard and deploys
   it to GitHub Pages on every push (data is bundled into the site at build
   time).

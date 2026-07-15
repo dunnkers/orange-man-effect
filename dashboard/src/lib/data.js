@@ -30,6 +30,14 @@ export function loadIntraday(eventId) {
   return intradayCache.get(eventId)
 }
 
+let analyticsPromise = null
+
+/** Precomputed event-study dataset (hourly aligned reaction paths). */
+export function loadAnalytics() {
+  if (!analyticsPromise) analyticsPromise = getJSON('analytics.json')
+  return analyticsPromise
+}
+
 const monthCache = new Map()
 
 /** All filtered news articles for a given YYYY-MM-DD (from the monthly file). */

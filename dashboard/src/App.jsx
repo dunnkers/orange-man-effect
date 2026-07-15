@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { loadDashboardData } from './lib/data.js'
 import { paletteFor } from './lib/palette.js'
 import Controls, { RANGES } from './components/Controls.jsx'
@@ -6,6 +6,13 @@ import StatTiles from './components/StatTiles.jsx'
 import PriceChart from './components/PriceChart.jsx'
 import EventList from './components/EventList.jsx'
 import EventDetail from './components/EventDetail.jsx'
+
+const ImpactLab = lazy(() => import('./components/ImpactLab.jsx'))
+
+function readHash() {
+  const params = new URLSearchParams(location.hash.slice(1))
+  return { view: params.get('v') === 'impact' ? 'impact' : 'timeline', event: params.get('e') }
+}
 
 function usePersistedTheme() {
   const [theme, setTheme] = useState(() => {
@@ -30,11 +37,21 @@ export default function App() {
   const [zoom, setZoom] = useState(null) // [startDate, endDate] from drag-select
   const [categories, setCategories] = useState(null) // null = all
   const [minSig, setMinSig] = useState(1)
-  const [selectedId, setSelectedId] = useState(null)
+  const [view, setView] = useState(() => readHash().view)
+  const [selectedId, setSelectedId] = useState(() => readHash().event)
 
   useEffect(() => {
     loadDashboardData().then(setData, (e) => setError(e.message))
   }, [])
+
+  // Shareable URL state: #v=impact&e=<event-id>
+  useEffect(() => {
+    const params = new URLSearchParams()
+    if (view === 'impact') params.set('v', 'impact')
+    if (selectedId) params.set('e', selectedId)
+    const hash = params.toString()
+    history.replaceState(null, '', hash ? `#${hash}` : location.pathname + location.search)
+  }, [view, selectedId])
 
   const palette = useMemo(() => paletteFor(theme), [theme])
 
@@ -109,7 +126,30 @@ export default function App() {
         </div>
       </header>
 
-      <StatTiles model={model} />
+      <div className="view-tabs" role="tablist" aria-label="Dashboard view">
+        <span className="seg">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={view === 'timeline'}
+            className={view === 'timeline' ? 'on' : ''}
+            onClick={() => setView('timeline')}
+          >
+            Timeline
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={view === 'impact'}
+            className={view === 'impact' ? 'on' : ''}
+            onClick={() => setView('impact')}
+          >
+            Impact lab
+          </button>
+        </span>
+      </div>
+
+      {view === 'timeline' && <StatTiles model={model} />}
 
       <Controls
         config={model.config}
@@ -129,27 +169,35 @@ export default function App() {
         setMinSig={setMinSig}
       />
 
-      <PriceChart
-        model={model}
-        selectedId={selectedId}
-        onSelect={setSelectedId}
-        onZoom={(a, b) => setZoom(a < b ? [a, b] : [b, a])}
-      />
-
-      <div className="browser">
-        <section className="card event-list" aria-label="Event timeline">
-          <h2>Event timeline · {model.visibleEvents.length} events</h2>
-          <EventList
-            events={model.visibleEvents}
-            config={model.config}
+      {view === 'timeline' ? (
+        <>
+          <PriceChart
+            model={model}
             selectedId={selectedId}
             onSelect={setSelectedId}
+            onZoom={(a, b) => setZoom(a < b ? [a, b] : [b, a])}
           />
-        </section>
-        <section className="card event-detail" aria-label="Event detail">
-          <EventDetail event={selectedEvent} model={model} />
-        </section>
-      </div>
+
+          <div className="browser">
+            <section className="card event-list" aria-label="Event timeline">
+              <h2>Event timeline · {model.visibleEvents.length} events</h2>
+              <EventList
+                events={model.visibleEvents}
+                config={model.config}
+                selectedId={selectedId}
+                onSelect={setSelectedId}
+              />
+            </section>
+            <section className="card event-detail" aria-label="Event detail">
+              <EventDetail event={selectedEvent} model={model} onSelect={setSelectedId} />
+            </section>
+          </div>
+        </>
+      ) : (
+        <Suspense fallback={<p className="loading">Loading Impact lab…</p>}>
+          <ImpactLab model={model} />
+        </Suspense>
+      )}
 
       <footer className="foot">
         Prices: Alpaca Market Data (daily close + 5-minute bars, split-adjusted). News: Benzinga

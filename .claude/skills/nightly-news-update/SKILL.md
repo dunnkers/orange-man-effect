@@ -30,7 +30,14 @@ python3 scripts/fetch_intraday.py # 5-min windows around events -> data/intraday
 `fetch_intraday.py` refreshes any event whose reaction window is still open
 (recent events) and skips ones marked complete. Run it a second time at the
 END of the night if you added new events in step 3, so they get their intraday
-window immediately.
+window immediately — and always finish with:
+
+```bash
+python3 scripts/build_analytics.py   # regenerates data/analytics.json (Impact lab)
+```
+
+The dashboard's Impact lab reads analytics.json; forgetting this step leaves
+the event-study view stale even though events.json is current.
 
 Both scripts resume from the last stored date automatically and heal small
 gaps by re-fetching a few days of overlap. If the repo has been stale for a
