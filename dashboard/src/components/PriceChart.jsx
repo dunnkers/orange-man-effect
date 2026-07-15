@@ -1,94 +1,111 @@
-import { useMemo, useRef, useState } from 'react'
-import { fmtDate, fmtDateShort, fmtMoney, fmtPct, niceTicks } from '../lib/format.js'
+import { useMemo, useState } from 'react'
+import {
+  ComposedChart,
+  Line,
+  Scatter,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  ReferenceArea,
+  ReferenceLine,
+  ResponsiveContainer,
+} from 'recharts'
+import { fmtDate, fmtDateShort, fmtMoney, fmtPct } from '../lib/format.js'
 
-const W = 1160
-const H = 380
-const PAD = { top: 18, right: 16, bottom: 26, left: 52 }
-const PW = W - PAD.left - PAD.right
-const PH = H - PAD.top - PAD.bottom
-
-export default function PriceChart({ model, selectedId, onSelect }) {
-  const { series, dates, visibleEvents, primary } = model
-  const wrapRef = useRef(null)
-  const [hover, setHover] = useState(null) // { i, px, py }
-
+export default function PriceChart({ model, selectedId, onSelect, onZoom }) {
+  const { series, dates, visibleEvents, primary, palette } = model
   const normalized = series.length > 1
+  const [drag, setDrag] = useState(null) // { from, to }
 
-  const geom = useMemo(() => {
-    const dateIndex = new Map(dates.map((d, i) => [d, i]))
-    let min = Infinity
-    let max = -Infinity
+  const { rows, eventsByDate } = useMemo(() => {
+    const byDate = new Map(dates.map((d) => [d, { date: d }]))
     for (const s of series) {
-      for (const v of s.values) {
-        if (v < min) min = v
-        if (v > max) max = v
+      s.bars.forEach((b, j) => {
+        const row = byDate.get(b.date)
+        if (row) row[s.symbol] = +s.values[j].toFixed(normalized ? 2 : 4)
+      })
+    }
+    // Snap events to the nearest trading day at-or-after their date.
+    const eventsByDate = new Map()
+    for (const e of visibleEvents) {
+      let d = e.date
+      if (!byDate.has(d)) d = dates.find((x) => x > e.date) ?? dates[dates.length - 1]
+      if (!eventsByDate.has(d)) eventsByDate.set(d, [])
+      eventsByDate.get(d).push(e)
+    }
+    for (const [d, evts] of eventsByDate) {
+      const row = byDate.get(d)
+      if (row && row[primary] != null) {
+        row.eventY = row[primary]
+        row.events = evts
       }
     }
-    const spanPad = (max - min || 1) * 0.06
-    min -= spanPad
-    max += spanPad
-    const x = (i) => PAD.left + (dates.length > 1 ? (i / (dates.length - 1)) * PW : PW / 2)
-    const y = (v) => PAD.top + PH - ((v - min) / (max - min)) * PH
+    return { rows: [...byDate.values()], eventsByDate }
+  }, [series, dates, visibleEvents, primary, normalized])
 
-    const lines = series.map((s) => {
-      const pts = s.bars
-        .map((b, j) => {
-          const i = dateIndex.get(b.date)
-          return i == null ? null : [x(i), y(s.values[j]), i, s.values[j], b]
-        })
-        .filter(Boolean)
-      return { ...s, pts, path: pts.map((p, k) => `${k ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('') }
-    })
-
-    // Snap each event to the nearest trading day at-or-after its date (falls
-    // back to before, for events on the final weekend of the range).
-    const prim = lines.find((l) => l.symbol === primary) || lines[0]
-    const byIndex = new Map(prim.pts.map((p) => [p[2], p]))
-    const markers = visibleEvents
-      .map((e) => {
-        let i = dateIndex.get(e.date)
-        if (i == null) {
-          i = dates.findIndex((d) => d > e.date)
-          if (i === -1) i = dates.length - 1
-        }
-        const pt = byIndex.get(i)
-        if (!pt) return null
-        return { event: e, i, cx: pt[0], cy: pt[1] }
-      })
-      .filter(Boolean)
-
-    return { x, y, min, max, lines, markers, dateIndex }
-  }, [series, dates, visibleEvents, primary])
-
-  const ticks = niceTicks(geom.min, geom.max, 5)
   const monthTicks = useMemo(() => {
     const out = []
-    let lastMonth = ''
-    dates.forEach((d, i) => {
+    let last = ''
+    for (const d of dates) {
       const m = d.slice(0, 7)
-      if (m !== lastMonth) {
-        out.push([i, d])
-        lastMonth = m
+      if (m !== last) {
+        out.push(d)
+        last = m
       }
-    })
+    }
     const every = Math.ceil(out.length / 12)
     return out.filter((_, k) => k % every === 0)
   }, [dates])
 
-  const eventsAt = (i) => geom.markers.filter((m) => m.i === i).map((m) => m.event)
+  const selectedDate = useMemo(() => {
+    for (const [d, evts] of eventsByDate) {
+      if (evts.some((e) => e.id === selectedId)) return d
+    }
+    return null
+  }, [eventsByDate, selectedId])
 
-  function handleMove(evt) {
-    const svg = evt.currentTarget
-    const rect = svg.getBoundingClientRect()
-    const px = ((evt.clientX - rect.left) / rect.width) * W
-    const frac = Math.min(1, Math.max(0, (px - PAD.left) / PW))
-    const i = Math.round(frac * (dates.length - 1))
-    setHover({ i, xr: (evt.clientX - rect.left) / rect.width, rectW: rect.width, rectH: rect.height })
+  function endDrag() {
+    if (drag && drag.to && drag.from !== drag.to) onZoom(drag.from, drag.to)
+    setDrag(null)
   }
 
-  const tooltip = hover && (
-    <Tooltip hover={hover} geom={geom} dates={dates} normalized={normalized} eventsAt={eventsAt} />
-  )
+  const EventDot = (props) => {
+    const { cx, cy, payload } = props
+    if (cx == null || cy == null || !payload.events) return null
+    const top = payload.events.reduce((a, b) => (b.significance > a.significance ? b : a))
+    const r = 3.5 + top.significance * 1.3
+    const isSel = payload.events.some((e) => e.id === selectedId)
+    return (
+      <g
+        className="evt-marker"
+        role="button"
+        tabIndex={0}
+        aria-label={`${fmtDate(payload.date)}: ${top.title}`}
+        onClick={(ev) => {
+          ev.stopPropagation()
+          onSelect(isSel ? null : top.id)
+        }}
+        onKeyDown={(ev) => {
+          if (ev.key === 'Enter' || ev.key === ' ') {
+            ev.preventDefault()
+            onSelect(isSel ? null : top.id)
+          }
+        }}
+      >
+        <circle cx={cx} cy={cy} r={r + 6} fill="transparent" />
+        <circle
+          className="evt-dot"
+          cx={cx}
+          cy={cy}
+          r={isSel ? r + 1.5 : r}
+          fill={palette.event}
+          stroke={palette.surface}
+          strokeWidth="2"
+        />
+      </g>
+    )
+  }
 
   return (
     <section className="card chart-card" aria-label="Price chart">
@@ -98,7 +115,7 @@ export default function PriceChart({ model, selectedId, onSelect }) {
             ? `Indexed to 100 at range start — ${series.map((s) => s.symbol).join(', ')}`
             : `${series[0].symbol} · ${series[0].name} — daily close`}
         </h2>
-        <span className="hint">Hover for values · click an orange marker to open the event</span>
+        <span className="hint">Drag to zoom · click an orange marker to open the event</span>
       </div>
       <div className="legend">
         {series.length > 1 &&
@@ -111,142 +128,93 @@ export default function PriceChart({ model, selectedId, onSelect }) {
           <span className="dot" /> Trump event (size = significance)
         </span>
       </div>
-      <div className="chart-wrap" ref={wrapRef}>
-        <svg
-          className="chart-svg"
-          viewBox={`0 0 ${W} ${H}`}
-          role="img"
-          aria-label={`Daily prices for ${series.map((s) => s.symbol).join(', ')} with Trump news events`}
-          onPointerMove={handleMove}
-          onPointerLeave={() => setHover(null)}
-        >
-          {ticks.map((t) => (
-            <g key={t}>
-              <line x1={PAD.left} x2={W - PAD.right} y1={geom.y(t)} y2={geom.y(t)} stroke="var(--grid)" strokeWidth="1" />
-              <text x={PAD.left - 8} y={geom.y(t) + 4} textAnchor="end" fontSize="11" fill="var(--text-muted)">
-                {normalized ? t : fmtMoney(t)}
-              </text>
-            </g>
-          ))}
-          {monthTicks.map(([i, d]) => (
-            <text key={d} x={geom.x(i)} y={H - 8} textAnchor="middle" fontSize="11" fill="var(--text-muted)">
-              {fmtDateShort(d)}
-            </text>
-          ))}
-          <line x1={PAD.left} x2={W - PAD.right} y1={PAD.top + PH} y2={PAD.top + PH} stroke="var(--baseline)" strokeWidth="1" />
-
-          {!normalized && (
-            <path
-              d={`${geom.lines[0].path}L${geom.lines[0].pts.at(-1)[0].toFixed(1)},${PAD.top + PH}L${geom.lines[0].pts[0][0].toFixed(1)},${PAD.top + PH}Z`}
-              fill={geom.lines[0].color}
-              opacity="0.1"
+      <div className="chart-wrap">
+        <ResponsiveContainer width="100%" height={380}>
+          <ComposedChart
+            data={rows}
+            margin={{ top: 14, right: 12, bottom: 4, left: 4 }}
+            onMouseDown={(st) => st?.activeLabel != null && setDrag({ from: st.activeLabel, to: null })}
+            onMouseMove={(st) => drag && st?.activeLabel != null && setDrag({ ...drag, to: st.activeLabel })}
+            onMouseUp={endDrag}
+            onMouseLeave={() => setDrag(null)}
+            style={{ userSelect: 'none', cursor: 'crosshair' }}
+          >
+            <CartesianGrid stroke={palette.grid} strokeWidth={1} vertical={false} />
+            <XAxis
+              dataKey="date"
+              ticks={monthTicks}
+              tickFormatter={fmtDateShort}
+              tick={{ fontSize: 11, fill: palette.muted }}
+              axisLine={{ stroke: palette.baseline }}
+              tickLine={false}
             />
-          )}
-          {geom.lines.map((l) => (
-            <path key={l.symbol} d={l.path} fill="none" stroke={l.color} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
-          ))}
-
-          {hover && (
-            <line
-              x1={geom.x(hover.i)}
-              x2={geom.x(hover.i)}
-              y1={PAD.top}
-              y2={PAD.top + PH}
-              stroke="var(--baseline)"
-              strokeWidth="1"
+            <YAxis
+              domain={[(min) => min * 0.99, (max) => max * 1.01]}
+              tickFormatter={(v) => (normalized ? Math.round(v) : fmtMoney(v))}
+              tick={{ fontSize: 11, fill: palette.muted }}
+              axisLine={false}
+              tickLine={false}
+              width={58}
             />
-          )}
-
-          {geom.markers
-            .filter((m) => m.event.id === selectedId)
-            .map(({ event: e, cx }) => (
-              <line
-                key={'sel-' + e.id}
-                x1={cx}
-                x2={cx}
-                y1={PAD.top}
-                y2={PAD.top + PH}
-                stroke="var(--accent-event)"
-                strokeWidth="1.5"
-                opacity="0.55"
+            <Tooltip
+              content={<ChartTooltip series={series} normalized={normalized} />}
+              cursor={{ stroke: palette.baseline, strokeWidth: 1 }}
+              isAnimationActive={false}
+            />
+            {series.map((s) => (
+              <Line
+                key={s.symbol}
+                dataKey={s.symbol}
+                stroke={s.color}
+                strokeWidth={2}
+                strokeLinejoin="round"
+                strokeLinecap="round"
+                dot={false}
+                activeDot={{ r: 4, stroke: palette.surface, strokeWidth: 2 }}
+                isAnimationActive={false}
+                connectNulls
               />
             ))}
-          {geom.markers.map(({ event: e, cx, cy }) => {
-            const r = 3.5 + e.significance * 1.3
-            const selected = e.id === selectedId
-            return (
-              <g
-                key={e.id}
-                className="evt-marker"
-                role="button"
-                tabIndex={0}
-                aria-label={`${fmtDate(e.date)}: ${e.title}`}
-                onClick={(ev) => {
-                  ev.stopPropagation()
-                  onSelect(selected ? null : e.id)
-                }}
-                onKeyDown={(ev) => {
-                  if (ev.key === 'Enter' || ev.key === ' ') {
-                    ev.preventDefault()
-                    onSelect(selected ? null : e.id)
-                  }
-                }}
-              >
-                <circle cx={cx} cy={cy} r={r + 6} fill="transparent" />
-                <circle
-                  className="evt-dot"
-                  cx={cx}
-                  cy={cy}
-                  r={selected ? r + 1.5 : r}
-                  fill="var(--accent-event)"
-                  stroke="var(--surface-1)"
-                  strokeWidth="2"
-                />
-              </g>
-            )
-          })}
-        </svg>
-        {tooltip}
+            {selectedDate && (
+              <ReferenceLine x={selectedDate} stroke={palette.event} strokeWidth={1.5} opacity={0.55} />
+            )}
+            <Scatter dataKey="eventY" shape={<EventDot />} isAnimationActive={false} />
+            {drag?.to != null && (
+              <ReferenceArea x1={drag.from} x2={drag.to} fill={palette.brush} stroke={palette.baseline} />
+            )}
+          </ComposedChart>
+        </ResponsiveContainer>
       </div>
       <DataTable series={series} normalized={normalized} />
     </section>
   )
 }
 
-function Tooltip({ hover, geom, dates, normalized, eventsAt }) {
-  const date = dates[hover.i]
-  const rows = geom.lines
-    .map((l) => {
-      const pt = l.pts.find((p) => p[2] === hover.i)
-      if (!pt) return null
-      const bar = pt[4]
-      const j = l.bars.indexOf(bar)
-      const prevBar = l.bars[j - 1]
-      const pct = prevBar ? ((bar.close - prevBar.close) / prevBar.close) * 100 : null
-      return { symbol: l.symbol, color: l.color, value: normalized ? pt[3] : bar.close, pct }
-    })
-    .filter(Boolean)
-  const evts = eventsAt(hover.i)
-  const leftFrac = hover.xr
-  const style =
-    leftFrac > 0.6
-      ? { right: `${(1 - leftFrac) * 100}%`, marginRight: 14, top: 18 }
-      : { left: `${leftFrac * 100}%`, marginLeft: 14, top: 18 }
-
+function ChartTooltip({ active, payload, label, series, normalized }) {
+  if (!active || !payload?.length) return null
+  const row = payload[0]?.payload
+  if (!row) return null
   return (
-    <div className="tooltip" style={style}>
-      <div className="t-date">{fmtDate(date)}</div>
-      {rows.map((r) => (
-        <div key={r.symbol} className="t-row">
-          <span className="t-key" style={{ '--k': r.color }} />
-          <span className="t-val">{normalized ? r.value.toFixed(1) : fmtMoney(r.value)}</span>
-          <span className="t-name">
-            {r.symbol}
-            {r.pct != null ? ` · ${fmtPct(r.pct)}` : ''}
-          </span>
-        </div>
-      ))}
-      {evts.map((e) => (
+    <div className="tooltip" style={{ position: 'static', pointerEvents: 'none' }}>
+      <div className="t-date">{fmtDate(label)}</div>
+      {series.map((s) => {
+        const v = row[s.symbol]
+        if (v == null) return null
+        const j = s.bars.findIndex((b) => b.date === label)
+        const prev = j > 0 ? s.bars[j - 1].close : null
+        const pct = prev != null ? ((s.bars[j].close - prev) / prev) * 100 : null
+        return (
+          <div key={s.symbol} className="t-row">
+            <span className="t-key" style={{ '--k': s.color }} />
+            <span className="t-val">{normalized ? v.toFixed(1) : fmtMoney(v)}</span>
+            <span className="t-name">
+              {s.symbol}
+              {pct != null ? ` · ${fmtPct(pct)}` : ''}
+            </span>
+          </div>
+        )
+      })}
+      {(row.events ?? []).map((e) => (
         <div key={e.id} className="t-event">
           <span className="dot" />
           <span>{e.title}</span>

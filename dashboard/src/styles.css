@@ -168,6 +168,18 @@ a { color: inherit; }
 .article .a-meta { font-size: 11.5px; color: var(--text-muted); margin-top: 2px; }
 .show-more { border: 0; background: transparent; color: var(--text-secondary); cursor: pointer; padding: 6px 0; font-size: 12.5px; text-decoration: underline; }
 
+/* Intraday reaction view */
+.intraday h3 { font-size: 12.5px; color: var(--text-muted); font-weight: 600; margin: 14px 0 8px; text-transform: uppercase; letter-spacing: 0.04em; }
+.intraday .anchor-time { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.mini-chips { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 10px; }
+.chip.mini { padding: 2px 9px; font-size: 11.5px; }
+.chip.mini:disabled { opacity: 0.4; cursor: default; }
+.horizon-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px; }
+.horizon-row .m { border: 1px solid var(--grid); border-radius: 8px; padding: 6px 9px; }
+.horizon-row .m .sym { font-size: 11.5px; color: var(--text-muted); }
+.horizon-row .m .pct { font-weight: 600; font-variant-numeric: tabular-nums; font-size: 13.5px; }
+.intraday-note { color: var(--text-muted); font-size: 11.5px; margin: 6px 0 0; }
+
 /* Data table (accessibility fallback) */
 .table-details { margin: 4px 0 16px; color: var(--text-secondary); }
 .table-details summary { cursor: pointer; font-size: 12.5px; padding: 4px 2px; }

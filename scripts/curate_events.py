@@ -329,6 +329,28 @@ EVENTS = [
         pattern=r"hormuz|fully open|trump-iran deal",
     ),
     dict(
+        date="2026-07-08", slug="ceasefire-over",
+        title="Iran ceasefire declared 'over': 'will probably hit them again tonight'",
+        summary="Trump calls the interim agreement with Iran dead and talks 'a waste of time', threatens to retake Kharg Island and re-impose the Hormuz blockade after Iranian boat attacks. Oil jumps to $75.",
+        category="geopolitics", significance=4, direction="up",
+        pattern=r"ceasefire|hit them again|kharg|blockade back",
+    ),
+    dict(
+        date="2026-07-13", slug="taking-over-strait",
+        title="'We're taking over the Strait' — US to be paid guardian of Hormuz",
+        summary="Trump says the US will control the Strait of Hormuz, charge a 20% toll on transiting cargo and strike Iran's remaining strait capabilities: 'Iran didn't get anything from me.' Crude rips 8.4% higher.",
+        category="geopolitics", significance=5, direction="up",
+        pattern=r"strait|hormuz|guardian",
+    ),
+    dict(
+        date="2026-07-14", slug="hormuz-toll-walkback",
+        title="Hormuz open to all but Iran; 20% toll floated, then abandoned",
+        summary="Trump reopens the strait to all traffic except Iran and pushes a 20% transit fee — dropped a day later in exchange for 'record' Gulf investments, as he declares 'oil is flowing like never before'. Prices stay elevated with 10% of global refining offline.",
+        category="geopolitics", significance=3, direction="mixed",
+        pattern=r"hormuz|toll|20%|oil is flowing",
+        extra_dates=["2026-07-15"],
+    ),
+    dict(
         date="2026-06-24", slug="doj-big-oil-probe",
         title="DOJ ordered to probe Big Oil over pump prices",
         summary="With crude down but gasoline still at $3.92, Trump orders a Justice Department investigation into oil companies 'gouging' Americans: 'Gasoline prices better start dropping'. Energy equities sink.",

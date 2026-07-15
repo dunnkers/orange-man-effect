@@ -1,5 +1,28 @@
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
 
+const ET_TIME = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/New_York',
+  hour: 'numeric',
+  minute: '2-digit',
+})
+const ET_DAYTIME = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'America/New_York',
+  month: 'short',
+  day: 'numeric',
+  hour: 'numeric',
+  minute: '2-digit',
+})
+
+/** "9:31 AM" in US-market time for an ISO timestamp. */
+export function fmtTimeET(iso) {
+  return ET_TIME.format(new Date(iso))
+}
+
+/** "Jul 13, 8:15 AM" in US-market time. */
+export function fmtDayTimeET(iso) {
+  return ET_DAYTIME.format(new Date(iso))
+}
+
 export function fmtDate(iso) {
   const [y, m, d] = iso.split('-').map(Number)
   return `${MONTHS[m - 1]} ${d}, ${y}`

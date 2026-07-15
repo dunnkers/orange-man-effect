@@ -82,18 +82,28 @@ def main() -> None:
         if path.exists():
             existing[sym] = json.loads(path.read_text())
 
+    known = [s for s in symbols if s in existing]
+    fresh = [s for s in symbols if s not in existing]
+
     if args.start:
         start = args.start
-    elif existing:
+    elif known:
         # Resume a few days before the earliest last-stored date to heal gaps.
-        last_dates = [e["bars"][-1]["date"] for e in existing.values() if e.get("bars")]
+        last_dates = [existing[s]["bars"][-1]["date"] for s in known if existing[s].get("bars")]
         resume = min(last_dates) if last_dates else default_start
         start = (dt.date.fromisoformat(resume) - dt.timedelta(days=5)).isoformat()
     else:
         start = default_start
 
-    print(f"Fetching daily bars for {symbols} from {start} to now")
-    fetched = fetch_bars(symbols, start)
+    fetched = {}
+    if known or args.start:
+        batch = symbols if args.start else known
+        print(f"Fetching daily bars for {batch} from {start} to now")
+        fetched.update(fetch_bars(batch, start))
+    if fresh and not args.start:
+        # Symbols without a stored file get the full history.
+        print(f"Fetching daily bars for new symbols {fresh} from {default_start} to now")
+        fetched.update(fetch_bars(fresh, default_start))
 
     for sym in symbols:
         merged: dict[str, dict] = {}

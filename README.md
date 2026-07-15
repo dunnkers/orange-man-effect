@@ -1,9 +1,11 @@
 # The Orange Man Effect 🛢️
 
-Correlating Trump statements with oil markets. Daily prices for oil-linked
-tickers (USO, BNO, XLE, XOM, CVX, OXY) overlaid with a curated, sourced
-timeline of his market-moving statements and actions — served as a static
-dashboard on GitHub Pages.
+Correlating Trump statements with markets. Daily prices for oil-linked
+tickers (USO, BNO, XLE, XOM, CVX, OXY) plus tech (QQQ) and gold (GLD)
+comparison series, overlaid with a curated, sourced timeline of his
+market-moving statements and actions — served as a static dashboard on
+GitHub Pages. Each event carries a minute-level view of the reaction from
+the exact moment the news broke.
 
 **Live dashboard:** https://dunnkers.github.io/orange-man-effect/
 
@@ -25,14 +27,18 @@ dashboard on GitHub Pages.
   - `events.json` — the curated timeline: each entry is a Trump statement or
     action judged to have moved oil, with significance (1–5), category,
     same-day ticker moves, and links to source articles
-- **`scripts/`** — stdlib-only Python: `fetch_prices.py` and `fetch_news.py`
-  (idempotent, resume from last stored date), `validate_data.py` (schema
-  check before committing), `curate_events.py` (the initial backfill's
-  editorial event list, kept as a record)
-- **`dashboard/`** — Vite + React SPA. Custom SVG chart with crosshair
-  tooltip, clickable event markers (orange, sized by significance), ticker
-  compare mode (indexed to 100), date-range/category/significance filters,
-  event detail panel with source links, light/dark theme.
+  - `intraday/<event-id>.json` — 5-minute bars for all tickers from 1 day
+    before to 3 days after each event's news-break moment, plus computed
+    +1h/+4h/+1d/+3d reactions (compact JSON; these files are bulky)
+- **`scripts/`** — stdlib-only Python: `fetch_prices.py`, `fetch_news.py` and
+  `fetch_intraday.py` (idempotent, resume from last stored state),
+  `validate_data.py` (schema check before committing), `curate_events.py`
+  (the initial backfill's editorial event list, kept as a record)
+- **`dashboard/`** — Vite + React SPA built on Recharts. Drag-to-zoom price
+  chart with crosshair tooltip and clickable event markers (orange, sized by
+  significance), ticker compare mode (indexed to 100), date-range/category/
+  significance filters, and an event detail panel with source links and a
+  minute-level reaction chart anchored at the moment the news broke.
 - **`.github/workflows/deploy-pages.yml`** — builds the dashboard and deploys
   it to GitHub Pages on every push (data is bundled into the site at build
   time).

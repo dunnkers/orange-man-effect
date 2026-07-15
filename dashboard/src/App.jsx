@@ -1,19 +1,11 @@
 import { useEffect, useMemo, useState } from 'react'
 import { loadDashboardData } from './lib/data.js'
+import { paletteFor } from './lib/palette.js'
 import Controls, { RANGES } from './components/Controls.jsx'
 import StatTiles from './components/StatTiles.jsx'
 import PriceChart from './components/PriceChart.jsx'
 import EventList from './components/EventList.jsx'
 import EventDetail from './components/EventDetail.jsx'
-
-const SERIES_VARS = [
-  'var(--series-1)',
-  'var(--series-2)',
-  'var(--series-3)',
-  'var(--series-4)',
-  'var(--series-5)',
-  'var(--series-6)',
-]
 
 function usePersistedTheme() {
   const [theme, setTheme] = useState(() => {
@@ -35,6 +27,7 @@ export default function App() {
 
   const [symbols, setSymbols] = useState(['USO'])
   const [range, setRange] = useState('1Y')
+  const [zoom, setZoom] = useState(null) // [startDate, endDate] from drag-select
   const [categories, setCategories] = useState(null) // null = all
   const [minSig, setMinSig] = useState(1)
   const [selectedId, setSelectedId] = useState(null)
@@ -43,21 +36,31 @@ export default function App() {
     loadDashboardData().then(setData, (e) => setError(e.message))
   }, [])
 
+  const palette = useMemo(() => paletteFor(theme), [theme])
+
   const model = useMemo(() => {
     if (!data) return null
     const { config, prices, events } = data
     const colorOf = Object.fromEntries(
-      config.tickers.map((t, i) => [t.symbol, SERIES_VARS[i % SERIES_VARS.length]]),
+      config.tickers.map((t, i) => [t.symbol, palette.series[i % palette.series.length]]),
     )
     const primary = symbols[0] || config.tickers[0].symbol
     const allDates = prices[primary].bars.map((b) => b.date)
     const lastDate = allDates[allDates.length - 1]
-    const days = RANGES[range]
-    const dates = days ? allDates.slice(-days) : allDates
+
+    let dates
+    if (zoom) {
+      dates = allDates.filter((d) => d >= zoom[0] && d <= zoom[1])
+    } else {
+      const days = RANGES[range]
+      dates = days ? allDates.slice(-days) : allDates
+    }
+    if (dates.length < 2) dates = allDates.slice(-22)
     const startDate = dates[0]
+    const endDate = dates[dates.length - 1]
 
     const series = symbols.map((sym) => {
-      const bars = prices[sym].bars.filter((b) => b.date >= startDate)
+      const bars = prices[sym].bars.filter((b) => b.date >= startDate && b.date <= endDate)
       const base = bars[0]?.close ?? 1
       return {
         symbol: sym,
@@ -70,10 +73,10 @@ export default function App() {
 
     const catOk = (c) => !categories || categories.includes(c)
     const visibleEvents = events.filter(
-      (e) => e.date >= startDate && e.date <= lastDate && e.significance >= minSig && catOk(e.category),
+      (e) => e.date >= startDate && e.date <= endDate && e.significance >= minSig && catOk(e.category),
     )
-    return { config, events, prices, series, dates, visibleEvents, primary, colorOf, lastDate }
-  }, [data, symbols, range, categories, minSig])
+    return { config, events, prices, series, dates, visibleEvents, primary, colorOf, lastDate, palette }
+  }, [data, symbols, range, zoom, categories, minSig, palette])
 
   if (error) return <div className="app"><p className="error">Failed to load data: {error}</p></div>
   if (!model) return <div className="app"><p className="loading">Loading market data…</p></div>
@@ -88,9 +91,9 @@ export default function App() {
             The <span className="tag">Orange Man</span> Effect
           </h1>
           <p className="sub">
-            What happens to oil when Trump talks? Daily prices for oil-linked tickers, overlaid
-            with his market-moving statements and actions. Click a marker or a timeline entry for
-            the story and sources.
+            What happens to markets when Trump talks? Daily prices for oil, tech and gold tickers,
+            overlaid with his market-moving statements. Click an orange marker for the story, the
+            sources, and a minute-level view of the reaction. Drag across the chart to zoom.
           </p>
         </div>
         <div className="meta">
@@ -114,14 +117,24 @@ export default function App() {
         symbols={symbols}
         setSymbols={setSymbols}
         range={range}
-        setRange={setRange}
+        setRange={(r) => {
+          setZoom(null)
+          setRange(r)
+        }}
+        zoom={zoom}
+        clearZoom={() => setZoom(null)}
         categories={categories}
         setCategories={setCategories}
         minSig={minSig}
         setMinSig={setMinSig}
       />
 
-      <PriceChart model={model} selectedId={selectedId} onSelect={setSelectedId} />
+      <PriceChart
+        model={model}
+        selectedId={selectedId}
+        onSelect={setSelectedId}
+        onZoom={(a, b) => setZoom(a < b ? [a, b] : [b, a])}
+      />
 
       <div className="browser">
         <section className="card event-list" aria-label="Event timeline">
@@ -134,14 +147,14 @@ export default function App() {
           />
         </section>
         <section className="card event-detail" aria-label="Event detail">
-          <EventDetail event={selectedEvent} config={model.config} />
+          <EventDetail event={selectedEvent} model={model} />
         </section>
       </div>
 
       <footer className="foot">
-        Prices: Alpaca Market Data (daily close, split-adjusted). News: Benzinga via Alpaca,
-        NewsAPI.ai, NewsAPI.org. Event curation and significance ratings are editorial judgments
-        made by the nightly agent — not investment advice.{' '}
+        Prices: Alpaca Market Data (daily close + 5-minute bars, split-adjusted). News: Benzinga
+        via Alpaca, NewsAPI.ai, NewsAPI.org. Event curation and significance ratings are editorial
+        judgments made by the nightly agent — not investment advice.{' '}
         <a href="https://github.com/dunnkers/orange-man-effect">Source &amp; data on GitHub</a>
       </footer>
     </div>

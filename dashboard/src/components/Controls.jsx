@@ -7,6 +7,8 @@ export default function Controls({
   setSymbols,
   range,
   setRange,
+  zoom,
+  clearZoom,
   categories,
   setCategories,
   minSig,
@@ -36,11 +38,21 @@ export default function Controls({
         <span className="group-label">Range</span>
         <span className="seg">
           {Object.keys(RANGES).map((r) => (
-            <button key={r} type="button" className={r === range ? 'on' : ''} onClick={() => setRange(r)}>
+            <button
+              key={r}
+              type="button"
+              className={!zoom && r === range ? 'on' : ''}
+              onClick={() => setRange(r)}
+            >
               {r}
             </button>
           ))}
         </span>
+        {zoom && (
+          <button type="button" className="chip on" onClick={clearZoom}>
+            ✕ {zoom[0]} → {zoom[1]}
+          </button>
+        )}
       </div>
 
       <div className="control-group" role="group" aria-label="Tickers">

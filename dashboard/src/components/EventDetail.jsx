@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
 import { loadNewsForDate } from '../lib/data.js'
 import { fmtDate, fmtPct, moveClass } from '../lib/format.js'
+import IntradayChart from './IntradayChart.jsx'
 
-export default function EventDetail({ event, config }) {
+export default function EventDetail({ event, model }) {
+  const config = model.config
   const [moreNews, setMoreNews] = useState([])
   const [showAll, setShowAll] = useState(false)
 
@@ -53,14 +55,19 @@ export default function EventDetail({ event, config }) {
         </div>
         <p className="d-summary">{event.summary}</p>
 
+        <IntradayChart event={event} model={model} />
+
         {Object.keys(event.moves || {}).length > 0 && (
-          <div className="moves-grid">
-            {Object.entries(event.moves).map(([sym, pct]) => (
-              <div className="m" key={sym}>
-                <div className="sym">{sym} same-day</div>
-                <div className={'pct move ' + moveClass(pct)}>{fmtPct(pct)}</div>
-              </div>
-            ))}
+          <div className="articles" style={{ marginTop: 14 }}>
+            <h3>Same-day close-over-close</h3>
+            <div className="moves-grid">
+              {Object.entries(event.moves).map(([sym, pct]) => (
+                <div className="m" key={sym}>
+                  <div className="sym">{sym}</div>
+                  <div className={'pct move ' + moveClass(pct)}>{fmtPct(pct)}</div>
+                </div>
+              ))}
+            </div>
           </div>
         )}
 

@@ -17,6 +17,19 @@ export async function loadDashboardData() {
   return { config, events, prices }
 }
 
+const intradayCache = new Map()
+
+/** Intraday window (5-min bars + reactions) for an event, or null if absent. */
+export function loadIntraday(eventId) {
+  if (!intradayCache.has(eventId)) {
+    intradayCache.set(
+      eventId,
+      getJSON(`intraday/${eventId}.json`).catch(() => null),
+    )
+  }
+  return intradayCache.get(eventId)
+}
+
 const monthCache = new Map()
 
 /** All filtered news articles for a given YYYY-MM-DD (from the monthly file). */

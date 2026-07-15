@@ -82,7 +82,7 @@ def main() -> None:
 
     load_env()
     config = load_config()
-    symbols = [t["symbol"] for t in config["tickers"]]
+    symbols = [t["symbol"] for t in config["tickers"] if t.get("news", True)]
     tracked = set(symbols)
     patterns = [re.compile(p, re.IGNORECASE) for p in config["news_filter"]["must_match"]]
 

@@ -7,11 +7,13 @@
     { "symbol": "XLE", "name": "Energy Select Sector SPDR", "kind": "etf", "color_slot": 3 },
     { "symbol": "XOM", "name": "Exxon Mobil", "kind": "stock", "color_slot": 4 },
     { "symbol": "CVX", "name": "Chevron", "kind": "stock", "color_slot": 5 },
-    { "symbol": "OXY", "name": "Occidental Petroleum", "kind": "stock", "color_slot": 6 }
+    { "symbol": "OXY", "name": "Occidental Petroleum", "kind": "stock", "color_slot": 6 },
+    { "symbol": "QQQ", "name": "Invesco QQQ (Nasdaq-100)", "kind": "etf", "color_slot": 7, "news": false },
+    { "symbol": "GLD", "name": "SPDR Gold Shares", "kind": "etf", "color_slot": 8, "news": false }
   ],
   "news_filter": {
     "must_match": ["\\btrump\\b"],
-    "note": "Case-insensitive regex applied to headline + summary of articles tagged with any tracked symbol."
+    "note": "Case-insensitive regex applied to headline + summary of articles tagged with any tracked symbol. Tickers with \"news\": false are price-only comparison series - they are excluded from the news query so broad-market articles don't flood the oil-focused dataset."
   },
   "event_categories": [
     { "id": "sanctions", "label": "Sanctions & Iran" },

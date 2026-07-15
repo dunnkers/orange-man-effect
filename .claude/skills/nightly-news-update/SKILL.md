@@ -22,9 +22,15 @@ mechanical fetching (scripted) and editorial judgment (yours).
 From the repo root:
 
 ```bash
-python3 scripts/fetch_prices.py   # extends data/prices/<SYM>.json (idempotent merge)
-python3 scripts/fetch_news.py    # extends data/news/YYYY-MM.json  (idempotent merge)
+python3 scripts/fetch_prices.py    # extends data/prices/<SYM>.json (idempotent merge)
+python3 scripts/fetch_news.py     # extends data/news/YYYY-MM.json  (idempotent merge)
+python3 scripts/fetch_intraday.py # 5-min windows around events -> data/intraday/<id>.json
 ```
+
+`fetch_intraday.py` refreshes any event whose reaction window is still open
+(recent events) and skips ones marked complete. Run it a second time at the
+END of the night if you added new events in step 3, so they get their intraday
+window immediately.
 
 Both scripts resume from the last stored date automatically and heal small
 gaps by re-fetching a few days of overlap. If the repo has been stale for a
@@ -131,6 +137,10 @@ git add data/
 git commit -m "data: nightly update YYYY-MM-DD (N bars days, M articles, K events)"
 git push origin main
 ```
+
+If the push fails with 403 (the session's built-in GitHub token can be
+read-only), push with the `GH_PAT` env var instead:
+`git push https://x-access-token:$GH_PAT@github.com/dunnkers/orange-man-effect.git main`
 
 If validation fails, fix the data before committing — never push a failing
 dataset, because the Pages build ships whatever is in `data/` verbatim. A

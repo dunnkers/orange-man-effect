@@ -43,7 +43,9 @@
       "XLE": 0.46,
       "XOM": 0.57,
       "CVX": -0.26,
-      "OXY": 0.28
+      "OXY": 0.28,
+      "QQQ": 0.21,
+      "GLD": -0.14
     },
     "articles": [
       {
@@ -74,7 +76,9 @@
       "XLE": -2.8,
       "XOM": -2.5,
       "CVX": -4.56,
-      "OXY": -4.64
+      "OXY": -4.64,
+      "QQQ": -0.15,
+      "GLD": 0.2
     },
     "articles": [
       {
@@ -117,7 +121,9 @@
       "XLE": 2.09,
       "XOM": 2.68,
       "CVX": 2.6,
-      "OXY": 2.63
+      "OXY": 2.63,
+      "QQQ": 1.23,
+      "GLD": 0.98
     },
     "articles": [
       {
@@ -148,7 +154,9 @@
       "XLE": -2.41,
       "XOM": -3.87,
       "CVX": -1.61,
-      "OXY": -1.6
+      "OXY": -1.6,
+      "QQQ": 0.06,
+      "GLD": 0.1
     },
     "articles": [
       {
@@ -173,7 +181,9 @@
       "XLE": 0.54,
       "XOM": 0.63,
       "CVX": 0.99,
-      "OXY": 0.21
+      "OXY": 0.21,
+      "QQQ": -2.78,
+      "GLD": -1.52
     },
     "articles": [
       {
@@ -204,7 +214,9 @@
       "XLE": 0.37,
       "XOM": 0.26,
       "CVX": 0.16,
-      "OXY": -0.04
+      "OXY": -0.04,
+      "QQQ": 2.04,
+      "GLD": -0.45
     },
     "articles": [
       {
@@ -253,7 +265,9 @@
       "XLE": 0.15,
       "XOM": -0.31,
       "CVX": -1.21,
-      "OXY": 0.28
+      "OXY": 0.28,
+      "QQQ": 0.73,
+      "GLD": 0.21
     },
     "articles": [
       {
@@ -296,7 +310,9 @@
       "XLE": 7.74,
       "XOM": 4.99,
       "CVX": 6.65,
-      "OXY": 11.41
+      "OXY": 11.41,
+      "QQQ": 12.0,
+      "GLD": 3.7
     },
     "articles": [
       {
@@ -321,7 +337,9 @@
       "XLE": 0.37,
       "XOM": 0.14,
       "CVX": 0.15,
-      "OXY": 2.61
+      "OXY": 2.61,
+      "QQQ": 1.31,
+      "GLD": -2.08
     },
     "articles": [
       {
@@ -352,7 +370,9 @@
       "XLE": 1.42,
       "XOM": 0.27,
       "CVX": 0.52,
-      "OXY": 1.21
+      "OXY": 1.21,
+      "QQQ": 1.52,
+      "GLD": 0.43
     },
     "articles": [
       {
@@ -395,7 +415,9 @@
       "XLE": 1.73,
       "XOM": 2.18,
       "CVX": 0.65,
-      "OXY": 3.78
+      "OXY": 3.78,
+      "QQQ": -1.26,
+      "GLD": 1.31
     },
     "articles": [
       {
@@ -438,7 +460,9 @@
       "XLE": 0.93,
       "XOM": 1.35,
       "CVX": 1.93,
-      "OXY": 1.43
+      "OXY": 1.43,
+      "QQQ": -0.98,
+      "GLD": 0.05
     },
     "articles": [
       {
@@ -481,7 +505,9 @@
       "XLE": -3.3,
       "XOM": -2.58,
       "CVX": -1.8,
-      "OXY": -3.68
+      "OXY": -3.68,
+      "QQQ": 0.91,
+      "GLD": 0.31
     },
     "articles": [
       {
@@ -524,7 +550,9 @@
       "XLE": -1.1,
       "XOM": -1.31,
       "CVX": -2.36,
-      "OXY": -2.68
+      "OXY": -2.68,
+      "QQQ": 0.36,
+      "GLD": -0.37
     },
     "articles": [
       {
@@ -549,7 +577,9 @@
       "XLE": 0.71,
       "XOM": 0.78,
       "CVX": 1.77,
-      "OXY": 0.43
+      "OXY": 0.43,
+      "QQQ": 0.21,
+      "GLD": -0.61
     },
     "articles": [
       {
@@ -580,7 +610,9 @@
       "XLE": -1.44,
       "XOM": -0.87,
       "CVX": -2.21,
-      "OXY": -2.31
+      "OXY": -2.31,
+      "QQQ": 0.13,
+      "GLD": -1.73
     },
     "articles": [
       {
@@ -617,7 +649,9 @@
       "XLE": 1.68,
       "XOM": 2.07,
       "CVX": 1.42,
-      "OXY": 5.04
+      "OXY": 5.04,
+      "QQQ": -0.08,
+      "GLD": 0.2
     },
     "articles": [
       {
@@ -642,7 +676,9 @@
       "XLE": 1.34,
       "XOM": 1.11,
       "CVX": 0.64,
-      "OXY": 2.76
+      "OXY": 2.76,
+      "QQQ": 0.84,
+      "GLD": 0.4
     },
     "articles": [
       {
@@ -685,7 +721,9 @@
       "XLE": 1.7,
       "XOM": 0.42,
       "CVX": 1.31,
-      "OXY": 1.76
+      "OXY": 1.76,
+      "QQQ": 0.08,
+      "GLD": -1.8
     },
     "articles": [
       {
@@ -710,7 +748,9 @@
       "XLE": 2.21,
       "XOM": 2.38,
       "CVX": 1.89,
-      "OXY": 4.39
+      "OXY": 4.39,
+      "QQQ": -1.85,
+      "GLD": 0.86
     },
     "articles": [
       {
@@ -789,7 +829,9 @@
       "XLE": 3.15,
       "XOM": 3.73,
       "CVX": 2.61,
-      "OXY": 5.46
+      "OXY": 5.46,
+      "QQQ": -0.57,
+      "GLD": 0.55
     },
     "articles": [
       {
@@ -832,7 +874,9 @@
       "XLE": -0.71,
       "XOM": -0.47,
       "CVX": 0.14,
-      "OXY": -0.33
+      "OXY": -0.33,
+      "QQQ": 0.08,
+      "GLD": 1.87
     },
     "articles": [
       {
@@ -875,7 +919,9 @@
       "XLE": 0.92,
       "XOM": 2.13,
       "CVX": 0.74,
-      "OXY": 1.32
+      "OXY": 1.32,
+      "QQQ": -0.6,
+      "GLD": 0.27
     },
     "articles": [
       {
@@ -906,7 +952,9 @@
       "XLE": 1.92,
       "XOM": 3.07,
       "CVX": 1.84,
-      "OXY": 2.55
+      "OXY": 2.55,
+      "QQQ": 0.75,
+      "GLD": 2.25
     },
     "articles": [
       {
@@ -943,7 +991,9 @@
       "XLE": 2.0,
       "XOM": 1.13,
       "CVX": 1.52,
-      "OXY": 2.13
+      "OXY": 2.13,
+      "QQQ": 0.13,
+      "GLD": 1.29
     },
     "articles": [
       {
@@ -974,7 +1024,9 @@
       "XLE": 0.16,
       "XOM": 0.3,
       "CVX": 0.02,
-      "OXY": 1.78
+      "OXY": 1.78,
+      "QQQ": -1.5,
+      "GLD": 1.58
     },
     "articles": [
       {
@@ -1011,7 +1063,9 @@
       "XLE": 0.93,
       "XOM": 1.29,
       "CVX": 2.7,
-      "OXY": 5.09
+      "OXY": 5.09,
+      "QQQ": -1.72,
+      "GLD": -1.97
     },
     "articles": [
       {
@@ -1048,7 +1102,9 @@
       "XLE": 0.54,
       "XOM": 0.91,
       "CVX": 1.73,
-      "OXY": -0.66
+      "OXY": -0.66,
+      "QQQ": 1.02,
+      "GLD": -2.26
     },
     "articles": [
       {
@@ -1085,7 +1141,9 @@
       "XLE": 1.69,
       "XOM": 3.36,
       "CVX": 1.62,
-      "OXY": 1.49
+      "OXY": 1.49,
+      "QQQ": -1.95,
+      "GLD": 3.51
     },
     "articles": [
       {
@@ -1116,7 +1174,9 @@
       "XLE": -0.96,
       "XOM": 0.28,
       "CVX": -0.21,
-      "OXY": 1.41
+      "OXY": 1.41,
+      "QQQ": -0.76,
+      "GLD": -0.03
     },
     "articles": [
       {
@@ -1153,7 +1213,9 @@
       "XLE": 0.47,
       "XOM": -0.06,
       "CVX": 0.79,
-      "OXY": 1.19
+      "OXY": 1.19,
+      "QQQ": 0.11,
+      "GLD": -1.92
     },
     "articles": [
       {
@@ -1190,7 +1252,9 @@
       "XLE": -3.51,
       "XOM": -4.69,
       "CVX": -4.29,
-      "OXY": -5.04
+      "OXY": -5.04,
+      "QQQ": 2.97,
+      "GLD": 0.63
     },
     "articles": [
       {
@@ -1233,7 +1297,9 @@
       "XLE": -2.76,
       "XOM": -3.65,
       "CVX": -2.21,
-      "OXY": -5.42
+      "OXY": -5.42,
+      "QQQ": 1.31,
+      "GLD": 1.33
     },
     "articles": [
       {
@@ -1276,7 +1342,9 @@
       "XLE": 1.45,
       "XOM": 0.46,
       "CVX": 1.49,
-      "OXY": 3.4
+      "OXY": 3.4,
+      "QQQ": -0.38,
+      "GLD": -2.83
     },
     "articles": [
       {
@@ -1313,7 +1381,9 @@
       "XLE": 2.29,
       "XOM": 2.73,
       "CVX": 2.05,
-      "OXY": 3.67
+      "OXY": 3.67,
+      "QQQ": 0.61,
+      "GLD": -1.07
     },
     "articles": [
       {
@@ -1356,7 +1426,9 @@
       "XLE": -4.12,
       "XOM": -4.0,
       "CVX": -3.88,
-      "OXY": -7.11
+      "OXY": -7.11,
+      "QQQ": 2.08,
+      "GLD": 3.03
     },
     "articles": [
       {
@@ -1393,7 +1465,9 @@
       "XLE": -2.43,
       "XOM": -3.86,
       "CVX": -3.0,
-      "OXY": -3.01
+      "OXY": -3.01,
+      "QQQ": 1.66,
+      "GLD": 1.43
     },
     "articles": [
       {
@@ -1430,7 +1504,9 @@
       "XLE": 1.79,
       "XOM": 2.84,
       "CVX": 1.85,
-      "OXY": 4.04
+      "OXY": 4.04,
+      "QQQ": 0.6,
+      "GLD": -1.4
     },
     "articles": [
       {
@@ -1467,7 +1543,9 @@
       "XLE": -0.34,
       "XOM": 0.67,
       "CVX": -0.16,
-      "OXY": -1.45
+      "OXY": -1.45,
+      "QQQ": -1.9,
+      "GLD": 0.27
     },
     "articles": [
       {
@@ -1504,7 +1582,9 @@
       "XLE": -1.63,
       "XOM": -2.03,
       "CVX": -2.57,
-      "OXY": -2.18
+      "OXY": -2.18,
+      "QQQ": -0.42,
+      "GLD": -3.02
     },
     "articles": [
       {
@@ -1524,6 +1604,141 @@
         "source": "benzinga",
         "url": "https://www.benzinga.com/markets/commodities/26/06/60064959/trump-blames-big-oil-for-3-92-gas-but-paul-krugman-warns-relief-wont-be-quick-it-drifts-down-like-feathers",
         "datetime": "2026-06-24T11:03:35Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-08-ceasefire-over",
+    "date": "2026-07-08",
+    "title": "Iran ceasefire declared 'over': 'will probably hit them again tonight'",
+    "summary": "Trump calls the interim agreement with Iran dead and talks 'a waste of time', threatens to retake Kharg Island and re-impose the Hormuz blockade after Iranian boat attacks. Oil jumps to $75.",
+    "category": "geopolitics",
+    "significance": 4,
+    "direction": "up",
+    "moves": {
+      "USO": 3.02,
+      "BNO": 3.91,
+      "XLE": 1.76,
+      "XOM": -0.4,
+      "CVX": 1.13,
+      "OXY": 3.7,
+      "QQQ": 0.28,
+      "GLD": -0.81
+    },
+    "articles": [
+      {
+        "headline": "Trump Declares Iran Ceasefire 'Over,' Says Talks Are 'a Waste of Time:' Report",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/26/07/60324761/trump-declares-iran-ceasefire-over-says-talks-are-a-waste-of-time-report",
+        "datetime": "2026-07-08T09:23:49Z"
+      },
+      {
+        "headline": "Stock Market Today: S&P 500, Dow, Nasdaq Futures Fall as Trump Says Iran Ceasefire Is 'Over'— Saratoga, Exxon Mobil, Levi's Strauss In Focus (UPDATED)",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/equities/26/07/60324576/stock-market-today-sp-500-dow-jones-futures-fall-as-trump-says-iran-ceasefire-is-over-saratoga-exxon-mobil-levi-strauss-in-focus",
+        "datetime": "2026-07-08T12:28:07Z"
+      },
+      {
+        "headline": "President Trump On Iran, Says  \"Will Probably Hit Them Again Tonight\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/07/60330133/president-trump-iran-says-will-probably-hit-them-again-tonight",
+        "datetime": "2026-07-08T13:05:37Z"
+      },
+      {
+        "headline": "President Trump On Iran, Says \"We May Take Over Kharg Island\"",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/07/60330858/president-trump-iran-says-we-may-take-over-kharg-island",
+        "datetime": "2026-07-08T13:28:16Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-13-taking-over-strait",
+    "date": "2026-07-13",
+    "title": "'We're taking over the Strait' — US to be paid guardian of Hormuz",
+    "summary": "Trump says the US will control the Strait of Hormuz, charge a 20% toll on transiting cargo and strike Iran's remaining strait capabilities: 'Iran didn't get anything from me.' Crude rips 8.4% higher.",
+    "category": "geopolitics",
+    "significance": 5,
+    "direction": "up",
+    "moves": {
+      "USO": 8.36,
+      "BNO": 9.13,
+      "XLE": 3.01,
+      "XOM": 4.05,
+      "CVX": 3.29,
+      "OXY": 3.63,
+      "QQQ": -1.9,
+      "GLD": -2.62
+    },
+    "articles": [
+      {
+        "headline": "President Trump Says About Iran And Oil That We're Taking Over Strait; Iran Didn't Get Anything From Me; Iran Has Nothing",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/07/60411496/president-trump-says-about-iran-and-oil-we-re-taking-over-strait-iran-didn-t-get-anything-me-iran-ha",
+        "datetime": "2026-07-13T12:15:15Z"
+      },
+      {
+        "headline": "President Trump Says We Had A Deal And Iran Broke It; We Will Be Guardian Of The Strait And Get Paid For It",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/26/07/60411538/president-trump-says-we-had-deal-and-iran-broke-it-we-will-be-guardian-strait-and-get-paid-it",
+        "datetime": "2026-07-13T12:18:54Z"
+      },
+      {
+        "headline": "President Trump On Truth Social Says Hormuz Strait Is Open, And Will Remain Open, With Or Without Iran; Reinstating Iranian Blockade; U.S.A. Will Be Known As \" Guardian Of Hormuz Strait,\" But Will Be Reimbursed At Rate Of 20% On All Cargo Shipped; Process And Formation Will Begin Immediately",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/general/macro-notification/26/07/60416252/president-trump-truth-social-says-hormuz-strait-open-and-will-remain-open-or-without-iran-reinstatin",
+        "datetime": "2026-07-13T14:20:27Z"
+      },
+      {
+        "headline": "UN's Shipping Agency Spokesperson Says Awaiting Further Details On Trump Comment That U.S. Will Charge 20% For Cargo Through Hormuz; UN's Shipping Agency Against Charging Fees For Any Strait Used For International Navigation; No Legal Basis For Introducing Mandatory Tolls For Transit Through A Strait",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/07/60420602/un-s-shipping-agency-spokesperson-says-awaiting-further-details-trump-comment-u-s-will-charge-20-car",
+        "datetime": "2026-07-13T16:08:52Z"
+      }
+    ]
+  },
+  {
+    "id": "2026-07-14-hormuz-toll-walkback",
+    "date": "2026-07-14",
+    "title": "Hormuz open to all but Iran; 20% toll floated, then abandoned",
+    "summary": "Trump reopens the strait to all traffic except Iran and pushes a 20% transit fee — dropped a day later in exchange for 'record' Gulf investments, as he declares 'oil is flowing like never before'. Prices stay elevated with 10% of global refining offline.",
+    "category": "geopolitics",
+    "significance": 3,
+    "direction": "mixed",
+    "moves": {
+      "USO": 2.02,
+      "BNO": 2.8,
+      "XLE": 0.37,
+      "XOM": 0.4,
+      "CVX": -0.24,
+      "OXY": -0.44,
+      "QQQ": 1.12,
+      "GLD": 1.37
+    },
+    "articles": [
+      {
+        "headline": "Semafor Reported President Trump Very Serious About 20% Toll On Cargo Transiting Through Strait Of Hormuz, White House Says Plan Has Been Pursued For Months",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/economics/macro-economic-events/26/07/60434201/semafor-reported-president-trump-very-serious-about-20-toll-cargo-transiting-through-strait-hormuz-w",
+        "datetime": "2026-07-14T09:21:13Z"
+      },
+      {
+        "headline": "Trump's Strait of Hormuz Blockade Could Push Oil Higher, Gas Prices Could Reach $4 a Gallon, Analyst Says",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/markets/commodities/26/07/60434214/trumps-strait-of-hormuz-blockade-could-push-oil-higher-gas-prices-could-reach-4-a-gallon-analyst-says",
+        "datetime": "2026-07-14T09:23:58Z"
+      },
+      {
+        "headline": "President Trump, On Social Media, Says Strait Of Hormuz Is Open To All Ship Traffic Except For Iran; I Have Decided To Replace 20% United States Reimbursement Fee With Trade And Investment Deals That Various Gulf States Will Be Making Into United States; We Will Have A Full Blockade, But Only On Ships Coming To And From Iranian Ports; Decided To Replace 20% United States Reimbursement Fee With Trade And Investment Deals",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/government/26/07/60446193/president-trump-social-media-says-strait-hormuz-open-all-ship-traffic-except-iran-i-have-decided-rep",
+        "datetime": "2026-07-14T15:07:17Z"
+      },
+      {
+        "headline": "Trump Abandons 20% Strait of Hormuz Fee, Says Gulf States Will Make 'Record' Investments in the US as CENTCOM Reaffirms Naval Blockade",
+        "source": "benzinga",
+        "url": "https://www.benzinga.com/news/politics/26/07/60460114/trump-abandons-hormuz-fee-gulf-states-make-record-investments",
+        "datetime": "2026-07-15T04:43:05Z"
       }
     ]
   }
